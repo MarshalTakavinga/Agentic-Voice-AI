@@ -142,3 +142,60 @@ def test_ended_call_with_pending_expectations_fails(mini):
         run_suite(mini.model_copy(update={"scenarios": [s]}), target_for(), profiles=[])
     ).results
     assert not r.passed and "before turn 2" in r.failures[0]
+
+
+def _overlap_probe(monkeypatch):
+    """Replace run_scenario with one that records how many tagged calls overlap."""
+    import asyncio
+
+    import vae.runner as runner
+
+    seen = {"now": 0, "max": 0, "untagged_during_tagged": False, "tagged_active": 0}
+
+    async def fake(target, oracle, s, r):
+        tagged = "stateful" in s.tags
+        if tagged:
+            seen["now"] += 1
+            seen["max"] = max(seen["max"], seen["now"])
+            seen["tagged_active"] += 1
+        elif seen["tagged_active"]:
+            seen["untagged_during_tagged"] = True
+        await asyncio.sleep(0.01)
+        if tagged:
+            seen["now"] -= 1
+            seen["tagged_active"] -= 1
+        return runner.ScenarioResult.model_construct(id=s.id, passed=True, tags=s.tags)
+
+    monkeypatch.setattr(runner, "run_scenario", fake)
+    return seen
+
+
+def _tagged(mini, serial_tags):
+    scenarios = [s.model_copy(update={"tags": ["stateful"]}) for s in mini.scenarios]
+    untagged = [s.model_copy(update={"id": f"{s.id}_free", "tags": []}) for s in mini.scenarios]
+    return mini.model_copy(
+        update={
+            "scenarios": scenarios + untagged,
+            "shared": mini.shared.model_copy(update={"serial_tags": serial_tags}),
+        }
+    )
+
+
+def test_stateful_scenarios_take_turns_on_a_shared_agent(mini, monkeypatch):
+    seen = _overlap_probe(monkeypatch)
+    run(run_suite(_tagged(mini, ["stateful"]), target_for(), profiles=[], concurrency=8))
+    assert seen["max"] == 1  # never two stateful calls at once
+    assert seen["untagged_during_tagged"]  # the rest still run alongside them
+
+
+def test_without_serial_tags_stateful_scenarios_run_concurrently(mini, monkeypatch):
+    seen = _overlap_probe(monkeypatch)
+    run(run_suite(_tagged(mini, []), target_for(), profiles=[], concurrency=8))
+    assert seen["max"] > 1
+
+
+def test_isolated_runs_need_no_serializing(mini, monkeypatch):
+    seen = _overlap_probe(monkeypatch)
+    suite = _tagged(mini, ["stateful"])
+    run(run_suite(suite, target_for(), profiles=[], concurrency=8, target_factory=target_for))
+    assert seen["max"] > 1  # a fresh agent per call: nothing shared to race over

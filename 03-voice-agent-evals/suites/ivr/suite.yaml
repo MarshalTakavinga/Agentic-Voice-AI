@@ -43,4 +43,11 @@ load:
   # calls interfere, so load runs leave them out. Their behavior is covered by isolated runs.
   exclude_tags: [stateful]
 
+shared:
+  # Against one shared IVR (a live server, or in-process without --isolate), stateful scenarios
+  # take turns: two concurrent callers otherwise race for the same technician slot, and the one
+  # that loses is escalated. That race is real behavior, not a regression, so it must not flake
+  # the gate. Isolated runs (--isolate) give every call a fresh agent and need no serializing.
+  serial_tags: [stateful]
+
 scenario_files: [scenarios/*.yaml]

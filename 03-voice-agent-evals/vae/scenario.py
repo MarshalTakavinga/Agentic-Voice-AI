@@ -163,6 +163,17 @@ class LoadConfig(_Strict):
     exclude_tags: list[str] = Field(default_factory=list)
 
 
+class SharedConfig(_Strict):
+    """How to run against one shared agent (a server, or in-process without ``--isolate``).
+
+    Scenarios carrying any of ``serial_tags`` change state other calls can see (bookings,
+    lockout counters), so they run one at a time instead of racing each other. Other
+    scenarios still run concurrently alongside them.
+    """
+
+    serial_tags: list[str] = Field(default_factory=list)
+
+
 class Suite(_Strict):
     name: str
     description: str = ""
@@ -170,6 +181,7 @@ class Suite(_Strict):
     noise: NoiseConfig = Field(default_factory=NoiseConfig)
     gates: Gates = Field(default_factory=Gates)
     load: LoadConfig = Field(default_factory=LoadConfig)
+    shared: SharedConfig = Field(default_factory=SharedConfig)
     scenarios: list[Scenario]
     fingerprint: str = ""  # hash of the suite's files, so reports name exactly what ran
 

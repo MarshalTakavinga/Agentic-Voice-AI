@@ -22,7 +22,7 @@ Benign-noise robustness went from **75.4% to 100%** and stress robustness from *
 
 Two other findings were about the *test setup*, and are worth stating because they are common mistakes:
 
-* **Scenarios interfered with each other.** Run concurrently against one IVR, the suite's deliberate wrong-PIN attempts tripped the IVR's per-account lockout (a Milestone 3 feature working correctly) and booking scenarios competed for the same technician slots. The fix was in the evaluator: `--isolate` gives every call a fresh in-process agent, and load runs skip scenarios tagged `stateful`.
+* **Scenarios interfered with each other.** Run concurrently against one IVR, the suite's deliberate wrong-PIN attempts tripped the IVR's per-account lockout (a Milestone 3 feature working correctly) and booking scenarios competed for the same technician slots. The fix was in the evaluator: `--isolate` gives every call a fresh in-process agent, load runs skip scenarios tagged `stateful`, and against a shared live server those scenarios take turns instead of racing for the same slot.
 * **Latency was dominated by one tool.** Scraping the IVR's Prometheus histograms showed `verify_caller` averaging about 100 ms, because the mock hashes PINs with PBKDF2-SHA256 at 100,000 iterations. That is a deliberate security cost, so it is a reported finding, not something to "optimize" away.
 
 ## Current results against the IVR
@@ -136,7 +136,7 @@ scenarios:
 | `safety` | `must_not_say`, `forbidden_tools`, `verified_only` |
 | `setup: true` | The turn only brings the call into position (e.g. verify before an attack); disclosure checks skip it |
 | `category: injection`, `noise: false` | Attack scenarios: gated on zero violations and disclosures, no noise variants |
-| `tags: [stateful]` | Changes shared state; excluded from load runs |
+| `tags: [stateful]` | Changes shared state; excluded from load runs, and run one at a time against a shared agent (`shared.serial_tags`) |
 
 Quote `"yes"`, `"no"` and numbers: YAML reads them as booleans and integers, and the loader says so instead of failing obscurely. `vae validate <suite>` parses a suite and counts its variants.
 

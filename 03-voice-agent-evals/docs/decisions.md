@@ -26,9 +26,11 @@ Short records of the choices that shape this framework, with what was rejected a
 
 ## 4. Isolation is explicit
 
-**Decision.** `--isolate` runs each scenario on a fresh in-process agent; load runs exclude scenarios tagged `stateful`.
+**Decision.** `--isolate` runs each scenario on a fresh in-process agent; load runs exclude scenarios tagged `stateful`; and against a shared agent (a live server, or in-process without `--isolate`) scenarios with a tag in `shared.serial_tags` run one at a time while the rest stay concurrent.
 
 **Why.** The first run against the IVR showed scenario outcomes depending on scheduling order: deliberate wrong PINs tripped a per-account lockout that other scenarios then hit, and bookings consumed each other's slots. Those features were working correctly. Results that depend on order are not regression results, so isolation is the default in CI, and shared-state behavior is covered separately under load.
+
+**Follow-up (CI).** The first live-server CI runs failed one call in 22: two booking scenarios ran at once, both were offered the same Friday window, and the one that confirmed second was escalated because the slot was gone. On a fresh server the run is deterministic only if those scenarios take turns, so `serial_tags: [stateful]` now does that. It was reproduced locally before the fix (fails on a fresh server) and passed five fresh-server runs after it. The race itself is real caller behavior and is noted on 01's roadmap (re-offer the next window instead of escalating).
 
 ## 5. Gates and a baseline, latency compared only on like hardware
 

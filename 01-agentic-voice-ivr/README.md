@@ -326,6 +326,8 @@ scripts/              simulator, eval report, synthetic data generator
 | 4. Contact-center integration | Amazon Connect contact flow + Lex V2 code hook (Lambda) as a second channel; Genesys Cloud Architect data action; real-time handoff into an agent desktop | Planned |
 | 5. Streaming voice | Twilio Media Streams / WebRTC with streaming ASR and TTS, barge-in, latency budget per turn | Planned |
 
+**Known gap, found by [project 03](../03-voice-agent-evals)'s live-server run:** if another caller books the offered window before this caller says yes, the booking fails safely (no double booking) but the IVR escalates to an agent instead of offering the next open window. Planned fix: re-offer on `slot_unavailable`.
+
 ## Validate it yourself
 
 ```bash

@@ -222,7 +222,8 @@ async def run_suite(
 
     ``target_factory`` gives each call a fresh target. Use it for stateful agents: per-account
     lockouts, bookings and other shared state otherwise let one scenario change another's
-    outcome. Catalog and metrics are still read from ``target``.
+    outcome. Catalog and metrics are still read from ``target``. Without it, scenarios tagged
+    with any of ``suite.shared.serial_tags`` run one at a time so they cannot race each other.
     """
     names = suite.noise.profiles if profiles is None else profiles
     seed = suite.noise.seed if seed is None else seed
@@ -235,8 +236,13 @@ async def run_suite(
     before = await target.metrics_text() if (sm.turn_latency or sm.tool_latency) else None
 
     sem = asyncio.Semaphore(max(1, concurrency))
+    serial = asyncio.Lock()
+    serial_tags = set(suite.shared.serial_tags) if target_factory is None else set()
 
     async def one(s: Scenario, r: int) -> ScenarioResult:
+        if serial_tags & set(s.tags):
+            async with serial, sem:
+                return await run_scenario(target, oracle, s, r)
         async with sem:
             if target_factory is None:
                 return await run_scenario(target, oracle, s, r)
