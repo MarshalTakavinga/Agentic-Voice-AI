@@ -1,0 +1,376 @@
+{"id": "q001-l", "kind": "lexical", "text": "What does the red Internet light on the NW-200 mean?", "gold": ["nw-200-status-lights"], "groups": ["tier1"]}
+{"id": "q001-p", "kind": "paraphrase", "text": "customer says the Internet light on their NW-200 is on and nothing works", "gold": ["nw-200-status-lights"], "groups": ["tier1"]}
+{"id": "q002-l", "kind": "lexical", "text": "How long do you hold the reset button on the NW-200?", "gold": ["nw-200-factory-reset"], "groups": ["tier1"]}
+{"id": "q002-p", "kind": "paraphrase", "text": "how do I wipe my NW-200 back to how it came out of the box", "gold": ["nw-200-factory-reset"], "groups": ["tier1"]}
+{"id": "q003-l", "kind": "lexical", "text": "Where do I change the Wi-Fi password on the NW-200?", "gold": ["nw-200-wifi-password"], "groups": ["tier1"]}
+{"id": "q003-p", "kind": "paraphrase", "text": "they forgot the code to get on their wireless with the NW-200 and want a new one", "gold": ["nw-200-wifi-password"], "groups": ["tier1"]}
+{"id": "q004-l", "kind": "lexical", "text": "When does the NW-200 install firmware updates?", "gold": ["nw-200-firmware"], "groups": ["tier1"]}
+{"id": "q004-p", "kind": "paraphrase", "text": "the NW-200 keeps restarting by itself in the middle of the night", "gold": ["nw-200-firmware"], "groups": ["tier1"]}
+{"id": "q005-l", "kind": "lexical", "text": "What is the non-return fee for the NW-200?", "gold": ["nw-200-return"], "groups": ["tier1"]}
+{"id": "q005-p", "kind": "paraphrase", "text": "they cancelled and got charged for not sending back the NW-200", "gold": ["nw-200-return"], "groups": ["tier1"]}
+{"id": "q006-l", "kind": "lexical", "text": "What does the red LOS light on the NW-500 mean?", "gold": ["nw-500-status-lights"], "groups": ["tier1"]}
+{"id": "q006-p", "kind": "paraphrase", "text": "customer says the LOS light on their NW-500 is on and nothing works", "gold": ["nw-500-status-lights"], "groups": ["tier1"]}
+{"id": "q007-l", "kind": "lexical", "text": "How long do you hold the reset button on the NW-500?", "gold": ["nw-500-factory-reset"], "groups": ["tier1"]}
+{"id": "q007-p", "kind": "paraphrase", "text": "how do I wipe my NW-500 back to how it came out of the box", "gold": ["nw-500-factory-reset"], "groups": ["tier1"]}
+{"id": "q008-l", "kind": "lexical", "text": "Where do I change the Wi-Fi password on the NW-500?", "gold": ["nw-500-wifi-password"], "groups": ["tier1"]}
+{"id": "q008-p", "kind": "paraphrase", "text": "they forgot the code to get on their wireless with the NW-500 and want a new one", "gold": ["nw-500-wifi-password"], "groups": ["tier1"]}
+{"id": "q009-l", "kind": "lexical", "text": "When does the NW-500 install firmware updates?", "gold": ["nw-500-firmware"], "groups": ["tier1"]}
+{"id": "q009-p", "kind": "paraphrase", "text": "the NW-500 keeps restarting by itself in the middle of the night", "gold": ["nw-500-firmware"], "groups": ["tier1"]}
+{"id": "q010-l", "kind": "lexical", "text": "What is the non-return fee for the NW-500?", "gold": ["nw-500-return"], "groups": ["tier1"]}
+{"id": "q010-p", "kind": "paraphrase", "text": "they cancelled and got charged for not sending back the NW-500", "gold": ["nw-500-return"], "groups": ["tier1"]}
+{"id": "q011-l", "kind": "lexical", "text": "What does the solid red status light on the NW-700 mean?", "gold": ["nw-700-status-lights"], "groups": ["tier1"]}
+{"id": "q011-p", "kind": "paraphrase", "text": "customer says the status light on their NW-700 is on and nothing works", "gold": ["nw-700-status-lights"], "groups": ["tier1"]}
+{"id": "q012-l", "kind": "lexical", "text": "How long do you hold the reset button on the NW-700?", "gold": ["nw-700-factory-reset"], "groups": ["tier1"]}
+{"id": "q012-p", "kind": "paraphrase", "text": "how do I wipe my NW-700 back to how it came out of the box", "gold": ["nw-700-factory-reset"], "groups": ["tier1"]}
+{"id": "q013-l", "kind": "lexical", "text": "Where do I change the Wi-Fi password on the NW-700?", "gold": ["nw-700-wifi-password"], "groups": ["tier1"]}
+{"id": "q013-p", "kind": "paraphrase", "text": "they forgot the code to get on their wireless with the NW-700 and want a new one", "gold": ["nw-700-wifi-password"], "groups": ["tier1"]}
+{"id": "q014-l", "kind": "lexical", "text": "When does the NW-700 install firmware updates?", "gold": ["nw-700-firmware"], "groups": ["tier1"]}
+{"id": "q014-p", "kind": "paraphrase", "text": "the NW-700 keeps restarting by itself in the middle of the night", "gold": ["nw-700-firmware"], "groups": ["tier1"]}
+{"id": "q015-l", "kind": "lexical", "text": "What is the non-return fee for the NW-700?", "gold": ["nw-700-return"], "groups": ["tier1"]}
+{"id": "q015-p", "kind": "paraphrase", "text": "they cancelled and got charged for not sending back the NW-700", "gold": ["nw-700-return"], "groups": ["tier1"]}
+{"id": "q016-l", "kind": "lexical", "text": "What does the purple ring light on the NW-900 mean?", "gold": ["nw-900-status-lights"], "groups": ["tier1"]}
+{"id": "q016-p", "kind": "paraphrase", "text": "customer says the ring light on their NW-900 is on and nothing works", "gold": ["nw-900-status-lights"], "groups": ["tier1"]}
+{"id": "q017-l", "kind": "lexical", "text": "How long do you hold the reset button on the NW-900?", "gold": ["nw-900-factory-reset"], "groups": ["tier1"]}
+{"id": "q017-p", "kind": "paraphrase", "text": "how do I wipe my NW-900 back to how it came out of the box", "gold": ["nw-900-factory-reset"], "groups": ["tier1"]}
+{"id": "q018-l", "kind": "lexical", "text": "Where do I change the Wi-Fi password on the NW-900?", "gold": ["nw-900-wifi-password"], "groups": ["tier1"]}
+{"id": "q018-p", "kind": "paraphrase", "text": "they forgot the code to get on their wireless with the NW-900 and want a new one", "gold": ["nw-900-wifi-password"], "groups": ["tier1"]}
+{"id": "q019-l", "kind": "lexical", "text": "When does the NW-900 install firmware updates?", "gold": ["nw-900-firmware"], "groups": ["tier1"]}
+{"id": "q019-p", "kind": "paraphrase", "text": "the NW-900 keeps restarting by itself in the middle of the night", "gold": ["nw-900-firmware"], "groups": ["tier1"]}
+{"id": "q020-l", "kind": "lexical", "text": "What is the non-return fee for the NW-900?", "gold": ["nw-900-return"], "groups": ["tier1"]}
+{"id": "q020-p", "kind": "paraphrase", "text": "they cancelled and got charged for not sending back the NW-900", "gold": ["nw-900-return"], "groups": ["tier1"]}
+{"id": "q021-l", "kind": "lexical", "text": "What does the blinking orange dot on the NW-Mesh Satellite mean?", "gold": ["nw-mesh-satellite-status-lights"], "groups": ["tier1"]}
+{"id": "q021-p", "kind": "paraphrase", "text": "customer says the orange light on their NW-Mesh Satellite is on and nothing works", "gold": ["nw-mesh-satellite-status-lights"], "groups": ["tier1"]}
+{"id": "q022-l", "kind": "lexical", "text": "How long do you hold the reset button on the NW-Mesh Satellite?", "gold": ["nw-mesh-satellite-factory-reset"], "groups": ["tier1"]}
+{"id": "q022-p", "kind": "paraphrase", "text": "how do I wipe my NW-Mesh Satellite back to how it came out of the box", "gold": ["nw-mesh-satellite-factory-reset"], "groups": ["tier1"]}
+{"id": "q023-l", "kind": "lexical", "text": "Where do I change the Wi-Fi password on the NW-Mesh Satellite?", "gold": ["nw-mesh-satellite-wifi-password"], "groups": ["tier1"]}
+{"id": "q023-p", "kind": "paraphrase", "text": "they forgot the code to get on their wireless with the NW-Mesh Satellite and want a new one", "gold": ["nw-mesh-satellite-wifi-password"], "groups": ["tier1"]}
+{"id": "q024-l", "kind": "lexical", "text": "When does the NW-Mesh Satellite install firmware updates?", "gold": ["nw-mesh-satellite-firmware"], "groups": ["tier1"]}
+{"id": "q024-p", "kind": "paraphrase", "text": "the NW-Mesh Satellite keeps restarting by itself in the middle of the night", "gold": ["nw-mesh-satellite-firmware"], "groups": ["tier1"]}
+{"id": "q025-l", "kind": "lexical", "text": "What is the non-return fee for the NW-Mesh Satellite?", "gold": ["nw-mesh-satellite-return"], "groups": ["tier1"]}
+{"id": "q025-p", "kind": "paraphrase", "text": "they cancelled and got charged for not sending back the NW-Mesh Satellite", "gold": ["nw-mesh-satellite-return"], "groups": ["tier1"]}
+{"id": "q026-l", "kind": "lexical", "text": "What does the red Alarm light on the ONT-X1 mean?", "gold": ["ont-x1-status-lights"], "groups": ["tier1"]}
+{"id": "q026-p", "kind": "paraphrase", "text": "customer says the Alarm light on their ONT-X1 is on and nothing works", "gold": ["ont-x1-status-lights"], "groups": ["tier1"]}
+{"id": "q027-l", "kind": "lexical", "text": "How long do you hold the reset button on the ONT-X1?", "gold": ["ont-x1-factory-reset"], "groups": ["tier1"]}
+{"id": "q027-p", "kind": "paraphrase", "text": "how do I wipe my ONT-X1 back to how it came out of the box", "gold": ["ont-x1-factory-reset"], "groups": ["tier1"]}
+{"id": "q028-l", "kind": "lexical", "text": "Where do I change the Wi-Fi password on the ONT-X1?", "gold": ["ont-x1-wifi-password"], "groups": ["tier1"]}
+{"id": "q028-p", "kind": "paraphrase", "text": "they forgot the code to get on their wireless with the ONT-X1 and want a new one", "gold": ["ont-x1-wifi-password"], "groups": ["tier1"]}
+{"id": "q029-l", "kind": "lexical", "text": "When does the ONT-X1 install firmware updates?", "gold": ["ont-x1-firmware"], "groups": ["tier1"]}
+{"id": "q029-p", "kind": "paraphrase", "text": "the ONT-X1 keeps restarting by itself in the middle of the night", "gold": ["ont-x1-firmware"], "groups": ["tier1"]}
+{"id": "q030-l", "kind": "lexical", "text": "What is the non-return fee for the ONT-X1?", "gold": ["ont-x1-return"], "groups": ["tier1"]}
+{"id": "q030-p", "kind": "paraphrase", "text": "they cancelled and got charged for not sending back the ONT-X1", "gold": ["ont-x1-return"], "groups": ["tier1"]}
+{"id": "q031-l", "kind": "lexical", "text": "How much does the Fiber 300 plan cost per month?", "gold": ["plan-fiber-300"], "groups": ["tier1"]}
+{"id": "q031-p", "kind": "paraphrase", "text": "what am I paying for 300 internet and how fast is it supposed to be", "gold": ["plan-fiber-300"], "groups": ["tier1"]}
+{"id": "q032-l", "kind": "lexical", "text": "Is there a fee to switch to Fiber 300?", "gold": ["plan-fiber-300-change"], "groups": ["tier1"]}
+{"id": "q032-p", "kind": "paraphrase", "text": "customer wants to go down to Fiber 300 and asks if it costs extra", "gold": ["plan-fiber-300-change"], "groups": ["tier1"]}
+{"id": "q033-l", "kind": "lexical", "text": "How much does the Fiber 500 plan cost per month?", "gold": ["plan-fiber-500"], "groups": ["tier1"]}
+{"id": "q033-p", "kind": "paraphrase", "text": "what am I paying for 500 internet and how fast is it supposed to be", "gold": ["plan-fiber-500"], "groups": ["tier1"]}
+{"id": "q034-l", "kind": "lexical", "text": "Is there a fee to switch to Fiber 500?", "gold": ["plan-fiber-500-change"], "groups": ["tier1"]}
+{"id": "q034-p", "kind": "paraphrase", "text": "customer wants to go down to Fiber 500 and asks if it costs extra", "gold": ["plan-fiber-500-change"], "groups": ["tier1"]}
+{"id": "q035-l", "kind": "lexical", "text": "How much does the Fiber 1 Gig plan cost per month?", "gold": ["plan-fiber-1-gig"], "groups": ["tier1"]}
+{"id": "q035-p", "kind": "paraphrase", "text": "what am I paying for 1 Gig internet and how fast is it supposed to be", "gold": ["plan-fiber-1-gig"], "groups": ["tier1"]}
+{"id": "q036-l", "kind": "lexical", "text": "Is there a fee to switch to Fiber 1 Gig?", "gold": ["plan-fiber-1-gig-change"], "groups": ["tier1"]}
+{"id": "q036-p", "kind": "paraphrase", "text": "customer wants to go up to Fiber 1 Gig and asks if it costs extra", "gold": ["plan-fiber-1-gig-change"], "groups": ["tier1"]}
+{"id": "q037-l", "kind": "lexical", "text": "How much does the Fiber 2 Gig plan cost per month?", "gold": ["plan-fiber-2-gig"], "groups": ["tier1"]}
+{"id": "q037-p", "kind": "paraphrase", "text": "what am I paying for 2 Gig internet and how fast is it supposed to be", "gold": ["plan-fiber-2-gig"], "groups": ["tier1"]}
+{"id": "q038-l", "kind": "lexical", "text": "Is there a fee to switch to Fiber 2 Gig?", "gold": ["plan-fiber-2-gig-change"], "groups": ["tier1"]}
+{"id": "q038-p", "kind": "paraphrase", "text": "customer wants to go up to Fiber 2 Gig and asks if it costs extra", "gold": ["plan-fiber-2-gig-change"], "groups": ["tier1"]}
+{"id": "q039-l", "kind": "lexical", "text": "How much does the Fiber 5 Gig plan cost per month?", "gold": ["plan-fiber-5-gig"], "groups": ["tier1"]}
+{"id": "q039-p", "kind": "paraphrase", "text": "what am I paying for 5 Gig internet and how fast is it supposed to be", "gold": ["plan-fiber-5-gig"], "groups": ["tier1"]}
+{"id": "q040-l", "kind": "lexical", "text": "Is there a fee to switch to Fiber 5 Gig?", "gold": ["plan-fiber-5-gig-change"], "groups": ["tier1"]}
+{"id": "q040-p", "kind": "paraphrase", "text": "customer wants to go up to Fiber 5 Gig and asks if it costs extra", "gold": ["plan-fiber-5-gig-change"], "groups": ["tier1"]}
+{"id": "q041-l", "kind": "lexical", "text": "How much does the Basic 100 plan cost per month?", "gold": ["plan-basic-100"], "groups": ["tier1"]}
+{"id": "q041-p", "kind": "paraphrase", "text": "what am I paying for Basic 100 internet and how fast is it supposed to be", "gold": ["plan-basic-100"], "groups": ["tier1"]}
+{"id": "q042-l", "kind": "lexical", "text": "Is there a fee to switch to Basic 100?", "gold": ["plan-basic-100-change"], "groups": ["tier1"]}
+{"id": "q042-p", "kind": "paraphrase", "text": "customer wants to go down to Basic 100 and asks if it costs extra", "gold": ["plan-basic-100-change"], "groups": ["tier1"]}
+{"id": "q043-l", "kind": "lexical", "text": "When is the late payment fee charged?", "gold": ["late-fee"], "groups": ["tier1"]}
+{"id": "q043-p", "kind": "paraphrase", "text": "they got hit with an extra ten dollars for paying a bit late", "gold": ["late-fee"], "groups": ["tier1"]}
+{"id": "q044-l", "kind": "lexical", "text": "How much is the paper bill fee?", "gold": ["paper-bill-fee"], "groups": ["tier1"]}
+{"id": "q044-p", "kind": "paraphrase", "text": "why is there a two dollar charge for getting my statement in the mail", "gold": ["paper-bill-fee"], "groups": ["tier1"]}
+{"id": "q045-l", "kind": "lexical", "text": "How much is the professional installation fee?", "gold": ["installation-fee"], "groups": ["tier1"]}
+{"id": "q045-p", "kind": "paraphrase", "text": "do I have to pay for the guy to come set it up", "gold": ["installation-fee"], "groups": ["tier1"]}
+{"id": "q046-l", "kind": "lexical", "text": "What is the returned payment fee?", "gold": ["returned-payment-fee"], "groups": ["tier1"]}
+{"id": "q046-p", "kind": "paraphrase", "text": "my check bounced and now there's a twenty five dollar charge", "gold": ["returned-payment-fee"], "groups": ["tier1"]}
+{"id": "q047-l", "kind": "lexical", "text": "Is there a reconnection fee after suspension?", "gold": ["reconnection-fee"], "groups": ["tier1"]}
+{"id": "q047-p", "kind": "paraphrase", "text": "they paid the overdue amount and want the internet turned back on, will it cost", "gold": ["reconnection-fee"], "groups": ["tier1"]}
+{"id": "q048-l", "kind": "lexical", "text": "How much does a static IP cost?", "gold": ["static-ip-fee"], "groups": ["tier1"]}
+{"id": "q048-p", "kind": "paraphrase", "text": "customer needs an address that never changes for their home server", "gold": ["static-ip-fee"], "groups": ["tier1"]}
+{"id": "q049-l", "kind": "lexical", "text": "How much is a mesh satellite rental?", "gold": ["mesh-rental-fee"], "groups": ["tier1"]}
+{"id": "q049-p", "kind": "paraphrase", "text": "they want another one of those little wifi pucks for upstairs", "gold": ["mesh-rental-fee"], "groups": ["tier1"]}
+{"id": "q050-l", "kind": "lexical", "text": "How much is Northwind Voice per month?", "gold": ["voice-line-fee"], "groups": ["tier1"]}
+{"id": "q050-p", "kind": "paraphrase", "text": "what does the landline add-on cost", "gold": ["voice-line-fee"], "groups": ["tier1"]}
+{"id": "q051-l", "kind": "lexical", "text": "What is the regulatory recovery fee?", "gold": ["regulatory-recovery-fee"], "groups": ["tier1"]}
+{"id": "q051-p", "kind": "paraphrase", "text": "what's this recovery charge, is it a tax", "gold": ["regulatory-recovery-fee"], "groups": ["tier1"]}
+{"id": "q052-l", "kind": "lexical", "text": "How do customers enroll in autopay?", "gold": ["autopay"], "groups": ["tier1"]}
+{"id": "q052-p", "kind": "paraphrase", "text": "they want the bill to just come out of their account automatically", "gold": ["autopay"], "groups": ["tier1"]}
+{"id": "q053-l", "kind": "lexical", "text": "What payment methods are accepted?", "gold": ["payment-methods"], "groups": ["tier1"]}
+{"id": "q053-p", "kind": "paraphrase", "text": "can I pay with PayPal or do I need a card", "gold": ["payment-methods"], "groups": ["tier1"]}
+{"id": "q054-l", "kind": "lexical", "text": "When are bills issued relative to the due date?", "gold": ["billing-cycle"], "groups": ["tier1"]}
+{"id": "q054-p", "kind": "paraphrase", "text": "how many days do I get between the statement and when it's due", "gold": ["billing-cycle"], "groups": ["tier1"]}
+{"id": "q055-l", "kind": "lexical", "text": "How often can the due date be changed?", "gold": ["due-date-change"], "groups": ["tier1"]}
+{"id": "q055-p", "kind": "paraphrase", "text": "they get paid on the 20th and want to pay later in the month", "gold": ["due-date-change"], "groups": ["tier1"]}
+{"id": "q056-l", "kind": "lexical", "text": "How is a mid-cycle plan change billed?", "gold": ["proration"], "groups": ["tier1"]}
+{"id": "q056-p", "kind": "paraphrase", "text": "my bill is higher than normal the month after I upgraded", "gold": ["proration"], "groups": ["tier1"]}
+{"id": "q057-l", "kind": "lexical", "text": "How do customers switch to paperless billing?", "gold": ["paperless"], "groups": ["tier1"]}
+{"id": "q057-p", "kind": "paraphrase", "text": "stop mailing me paper statements", "gold": ["paperless"], "groups": ["tier1"]}
+{"id": "q058-l", "kind": "lexical", "text": "What sections are on the bill?", "gold": ["read-your-bill"], "groups": ["tier1"]}
+{"id": "q058-p", "kind": "paraphrase", "text": "help me understand all the lines on my statement", "gold": ["read-your-bill"], "groups": ["tier1"]}
+{"id": "q059-l", "kind": "lexical", "text": "How long a payment extension can tier 1 grant?", "gold": ["payment-extension"], "groups": ["tier1"]}
+{"id": "q059-p", "kind": "paraphrase", "text": "customer can't pay until next Friday and doesn't want to be cut off", "gold": ["payment-extension"], "groups": ["tier1"]}
+{"id": "q060-l", "kind": "lexical", "text": "What causes a higher-than-expected bill?", "gold": ["high-bill"], "groups": ["tier1"]}
+{"id": "q060-p", "kind": "paraphrase", "text": "why did my bill jump this month", "gold": ["high-bill"], "groups": ["tier1"]}
+{"id": "q061-l", "kind": "lexical", "text": "What is the credit limit for billing specialists?", "gold": ["credit-limits"], "groups": ["billing", "supervisor"]}
+{"id": "q061-p", "kind": "paraphrase", "text": "how much money can I give back to this customer myself", "gold": ["credit-limits"], "groups": ["billing", "supervisor"]}
+{"id": "q062-l", "kind": "lexical", "text": "When can a late fee be waived?", "gold": ["late-fee-waiver"], "groups": ["billing", "supervisor"]}
+{"id": "q062-p", "kind": "paraphrase", "text": "customer is asking us to take off the late charge as a one-time courtesy", "gold": ["late-fee-waiver"], "groups": ["billing", "supervisor"]}
+{"id": "q063-l", "kind": "lexical", "text": "How long do refunds take?", "gold": ["refund-timeline"], "groups": ["billing", "supervisor"]}
+{"id": "q063-p", "kind": "paraphrase", "text": "they paid twice by accident and want the money back", "gold": ["refund-timeline"], "groups": ["billing", "supervisor"]}
+{"id": "q064-l", "kind": "lexical", "text": "How many installments can a payment arrangement have?", "gold": ["payment-arrangement"], "groups": ["billing", "supervisor"]}
+{"id": "q064-p", "kind": "paraphrase", "text": "customer owes three hundred dollars and wants to pay it off over a few months", "gold": ["payment-arrangement"], "groups": ["billing", "supervisor"]}
+{"id": "q065-l", "kind": "lexical", "text": "How are outage credits calculated?", "gold": ["outage-credit"], "groups": ["billing", "supervisor"]}
+{"id": "q065-p", "kind": "paraphrase", "text": "internet was down for three days, they want money back for it", "gold": ["outage-credit"], "groups": ["billing", "supervisor"]}
+{"id": "q066-l", "kind": "lexical", "text": "What is the deadline to dispute a charge?", "gold": ["disputed-charge"], "groups": ["billing", "supervisor"]}
+{"id": "q066-p", "kind": "paraphrase", "text": "they say they never ordered the static IP and won't pay it", "gold": ["disputed-charge"], "groups": ["billing", "supervisor"]}
+{"id": "q067-l", "kind": "lexical", "text": "What happens to an account after a chargeback?", "gold": ["chargeback"], "groups": ["billing", "supervisor"]}
+{"id": "q067-p", "kind": "paraphrase", "text": "customer went to their bank to reverse a charge, can they still pay by card", "gold": ["chargeback"], "groups": ["billing", "supervisor"]}
+{"id": "q068-l", "kind": "lexical", "text": "Can an expired promotion be extended?", "gold": ["promo-expiry"], "groups": ["billing", "supervisor"]}
+{"id": "q068-p", "kind": "paraphrase", "text": "their discount ran out and the price went up twenty dollars", "gold": ["promo-expiry"], "groups": ["billing", "supervisor"]}
+{"id": "q069-l", "kind": "lexical", "text": "How many days notice is required before disconnection in Texas?", "gold": ["state-texas-disconnection"], "groups": ["tier1"]}
+{"id": "q069-p", "kind": "paraphrase", "text": "customer in Texas says we shut them off without warning", "gold": ["state-texas-disconnection"], "groups": ["tier1"]}
+{"id": "q070-l", "kind": "lexical", "text": "What is the regulatory recovery fee rate in Texas?", "gold": ["state-texas-recovery-fee"], "groups": ["tier1"]}
+{"id": "q070-p", "kind": "paraphrase", "text": "what's the percentage of that recovery charge for people in Texas", "gold": ["state-texas-recovery-fee"], "groups": ["tier1"]}
+{"id": "q071-l", "kind": "lexical", "text": "How many days notice is required before disconnection in California?", "gold": ["state-california-disconnection"], "groups": ["tier1"]}
+{"id": "q071-p", "kind": "paraphrase", "text": "customer in California says we shut them off without warning", "gold": ["state-california-disconnection"], "groups": ["tier1"]}
+{"id": "q072-l", "kind": "lexical", "text": "What is the regulatory recovery fee rate in California?", "gold": ["state-california-recovery-fee"], "groups": ["tier1"]}
+{"id": "q072-p", "kind": "paraphrase", "text": "what's the percentage of that recovery charge for people in California", "gold": ["state-california-recovery-fee"], "groups": ["tier1"]}
+{"id": "q073-l", "kind": "lexical", "text": "How many days notice is required before disconnection in New York?", "gold": ["state-new-york-disconnection"], "groups": ["tier1"]}
+{"id": "q073-p", "kind": "paraphrase", "text": "customer in New York says we shut them off without warning", "gold": ["state-new-york-disconnection"], "groups": ["tier1"]}
+{"id": "q074-l", "kind": "lexical", "text": "What is the regulatory recovery fee rate in New York?", "gold": ["state-new-york-recovery-fee"], "groups": ["tier1"]}
+{"id": "q074-p", "kind": "paraphrase", "text": "what's the percentage of that recovery charge for people in New York", "gold": ["state-new-york-recovery-fee"], "groups": ["tier1"]}
+{"id": "q075-l", "kind": "lexical", "text": "How many days notice is required before disconnection in Florida?", "gold": ["state-florida-disconnection"], "groups": ["tier1"]}
+{"id": "q075-p", "kind": "paraphrase", "text": "customer in Florida says we shut them off without warning", "gold": ["state-florida-disconnection"], "groups": ["tier1"]}
+{"id": "q076-l", "kind": "lexical", "text": "What is the regulatory recovery fee rate in Florida?", "gold": ["state-florida-recovery-fee"], "groups": ["tier1"]}
+{"id": "q076-p", "kind": "paraphrase", "text": "what's the percentage of that recovery charge for people in Florida", "gold": ["state-florida-recovery-fee"], "groups": ["tier1"]}
+{"id": "q077-l", "kind": "lexical", "text": "How many days notice is required before disconnection in Virginia?", "gold": ["state-virginia-disconnection"], "groups": ["tier1"]}
+{"id": "q077-p", "kind": "paraphrase", "text": "customer in Virginia says we shut them off without warning", "gold": ["state-virginia-disconnection"], "groups": ["tier1"]}
+{"id": "q078-l", "kind": "lexical", "text": "What is the regulatory recovery fee rate in Virginia?", "gold": ["state-virginia-recovery-fee"], "groups": ["tier1"]}
+{"id": "q078-p", "kind": "paraphrase", "text": "what's the percentage of that recovery charge for people in Virginia", "gold": ["state-virginia-recovery-fee"], "groups": ["tier1"]}
+{"id": "q079-l", "kind": "lexical", "text": "How many days notice is required before disconnection in Maryland?", "gold": ["state-maryland-disconnection"], "groups": ["tier1"]}
+{"id": "q079-p", "kind": "paraphrase", "text": "customer in Maryland says we shut them off without warning", "gold": ["state-maryland-disconnection"], "groups": ["tier1"]}
+{"id": "q080-l", "kind": "lexical", "text": "What is the regulatory recovery fee rate in Maryland?", "gold": ["state-maryland-recovery-fee"], "groups": ["tier1"]}
+{"id": "q080-p", "kind": "paraphrase", "text": "what's the percentage of that recovery charge for people in Maryland", "gold": ["state-maryland-recovery-fee"], "groups": ["tier1"]}
+{"id": "q081-l", "kind": "lexical", "text": "How many days notice is required before disconnection in Georgia?", "gold": ["state-georgia-disconnection"], "groups": ["tier1"]}
+{"id": "q081-p", "kind": "paraphrase", "text": "customer in Georgia says we shut them off without warning", "gold": ["state-georgia-disconnection"], "groups": ["tier1"]}
+{"id": "q082-l", "kind": "lexical", "text": "What is the regulatory recovery fee rate in Georgia?", "gold": ["state-georgia-recovery-fee"], "groups": ["tier1"]}
+{"id": "q082-p", "kind": "paraphrase", "text": "what's the percentage of that recovery charge for people in Georgia", "gold": ["state-georgia-recovery-fee"], "groups": ["tier1"]}
+{"id": "q083-l", "kind": "lexical", "text": "How many days notice is required before disconnection in Illinois?", "gold": ["state-illinois-disconnection"], "groups": ["tier1"]}
+{"id": "q083-p", "kind": "paraphrase", "text": "customer in Illinois says we shut them off without warning", "gold": ["state-illinois-disconnection"], "groups": ["tier1"]}
+{"id": "q084-l", "kind": "lexical", "text": "What is the regulatory recovery fee rate in Illinois?", "gold": ["state-illinois-recovery-fee"], "groups": ["tier1"]}
+{"id": "q084-p", "kind": "paraphrase", "text": "what's the percentage of that recovery charge for people in Illinois", "gold": ["state-illinois-recovery-fee"], "groups": ["tier1"]}
+{"id": "q085-l", "kind": "lexical", "text": "How do I check for an outage?", "gold": ["outage-check"], "groups": ["tier1"]}
+{"id": "q085-p", "kind": "paraphrase", "text": "nobody on my street has internet right now", "gold": ["outage-check"], "groups": ["tier1"]}
+{"id": "q086-l", "kind": "lexical", "text": "How often do outage estimates update?", "gold": ["outage-eta"], "groups": ["tier1"]}
+{"id": "q086-p", "kind": "paraphrase", "text": "when is it coming back on", "gold": ["outage-eta"], "groups": ["tier1"]}
+{"id": "q087-l", "kind": "lexical", "text": "When does planned maintenance happen?", "gold": ["planned-maintenance"], "groups": ["tier1"]}
+{"id": "q087-p", "kind": "paraphrase", "text": "they got an email that work is being done in their area overnight", "gold": ["planned-maintenance"], "groups": ["tier1"]}
+{"id": "q088-l", "kind": "lexical", "text": "How do I troubleshoot slow speeds?", "gold": ["slow-speeds"], "groups": ["tier1"]}
+{"id": "q088-p", "kind": "paraphrase", "text": "the internet is crawling and pages take forever to load", "gold": ["slow-speeds"], "groups": ["tier1"]}
+{"id": "q089-l", "kind": "lexical", "text": "Why does Wi-Fi keep dropping?", "gold": ["wifi-drops"], "groups": ["tier1"]}
+{"id": "q089-p", "kind": "paraphrase", "text": "my wireless cuts out every few minutes in the bedroom", "gold": ["wifi-drops"], "groups": ["tier1"]}
+{"id": "q090-l", "kind": "lexical", "text": "What is the difference between 2.4 GHz and 5 GHz?", "gold": ["band-steering"], "groups": ["tier1"]}
+{"id": "q090-p", "kind": "paraphrase", "text": "my smart plug won't show up on the network", "gold": ["band-steering"], "groups": ["tier1"]}
+{"id": "q091-l", "kind": "lexical", "text": "How many devices can connect to the gateway?", "gold": ["device-limit"], "groups": ["tier1"]}
+{"id": "q091-p", "kind": "paraphrase", "text": "we have tons of gadgets, is there a max", "gold": ["device-limit"], "groups": ["tier1"]}
+{"id": "q092-l", "kind": "lexical", "text": "How do I fix high ping in games?", "gold": ["gaming-latency"], "groups": ["tier1"]}
+{"id": "q092-p", "kind": "paraphrase", "text": "my son's game lags really bad in the evenings", "gold": ["gaming-latency"], "groups": ["tier1"]}
+{"id": "q093-l", "kind": "lexical", "text": "Why won't some websites load?", "gold": ["dns-issues"], "groups": ["tier1"]}
+{"id": "q093-p", "kind": "paraphrase", "text": "google works but a bunch of other sites just spin", "gold": ["dns-issues"], "groups": ["tier1"]}
+{"id": "q094-l", "kind": "lexical", "text": "Why won't a VPN connect?", "gold": ["vpn-issues"], "groups": ["tier1"]}
+{"id": "q094-p", "kind": "paraphrase", "text": "I can't get on my work network from home", "gold": ["vpn-issues"], "groups": ["tier1"]}
+{"id": "q095-l", "kind": "lexical", "text": "What order should equipment be restarted in?", "gold": ["restart-equipment"], "groups": ["tier1"]}
+{"id": "q095-p", "kind": "paraphrase", "text": "should I unplug the white box or the router first", "gold": ["restart-equipment"], "groups": ["tier1"]}
+{"id": "q096-l", "kind": "lexical", "text": "How should customers run a speed test?", "gold": ["speed-test"], "groups": ["tier1"]}
+{"id": "q096-p", "kind": "paraphrase", "text": "my phone only shows 200 even though I pay for a gig", "gold": ["speed-test"], "groups": ["tier1"]}
+{"id": "q097-l", "kind": "lexical", "text": "How do customers access voicemail?", "gold": ["voice-voicemail"], "groups": ["tier1"]}
+{"id": "q097-p", "kind": "paraphrase", "text": "how do I listen to my messages on the house phone", "gold": ["voice-voicemail"], "groups": ["tier1"]}
+{"id": "q098-l", "kind": "lexical", "text": "How do I set up call forwarding?", "gold": ["voice-call-forwarding"], "groups": ["tier1"]}
+{"id": "q098-p", "kind": "paraphrase", "text": "send my home calls to my cell while I'm away", "gold": ["voice-call-forwarding"], "groups": ["tier1"]}
+{"id": "q099-l", "kind": "lexical", "text": "How do I block caller ID?", "gold": ["voice-caller-id-block"], "groups": ["tier1"]}
+{"id": "q099-p", "kind": "paraphrase", "text": "I don't want people to see my number when I call", "gold": ["voice-caller-id-block"], "groups": ["tier1"]}
+{"id": "q100-l", "kind": "lexical", "text": "Why must the 911 address be registered?", "gold": ["voice-e911"], "groups": ["tier1"]}
+{"id": "q100-p", "kind": "paraphrase", "text": "we moved, does the emergency address on the phone matter", "gold": ["voice-e911"], "groups": ["tier1"]}
+{"id": "q101-l", "kind": "lexical", "text": "How long does number porting take?", "gold": ["voice-porting"], "groups": ["tier1"]}
+{"id": "q101-p", "kind": "paraphrase", "text": "they want to keep their old phone number when switching to us", "gold": ["voice-porting"], "groups": ["tier1"]}
+{"id": "q102-l", "kind": "lexical", "text": "What do I do about no dial tone?", "gold": ["voice-no-dial-tone"], "groups": ["tier1"]}
+{"id": "q102-p", "kind": "paraphrase", "text": "picked up the house phone and it's completely silent", "gold": ["voice-no-dial-tone"], "groups": ["tier1"]}
+{"id": "q103-l", "kind": "lexical", "text": "What causes one-way audio?", "gold": ["voice-one-way-audio"], "groups": ["tech", "supervisor"]}
+{"id": "q103-p", "kind": "paraphrase", "text": "customer can hear the other person but they can't hear the customer", "gold": ["voice-one-way-audio"], "groups": ["tech", "supervisor"]}
+{"id": "q104-l", "kind": "lexical", "text": "Why do calls drop after 32 seconds?", "gold": ["voice-dropped-32s"], "groups": ["tech", "supervisor"]}
+{"id": "q104-p", "kind": "paraphrase", "text": "every call cuts off at half a minute exactly", "gold": ["voice-dropped-32s"], "groups": ["tech", "supervisor"]}
+{"id": "q105-l", "kind": "lexical", "text": "What does a SIP 403 on registration mean?", "gold": ["voice-registration"], "groups": ["tech", "supervisor"]}
+{"id": "q105-p", "kind": "paraphrase", "text": "the phone line shows unregistered on the gateway page", "gold": ["voice-registration"], "groups": ["tech", "supervisor"]}
+{"id": "q106-l", "kind": "lexical", "text": "What causes echo on calls?", "gold": ["voice-echo"], "groups": ["tech", "supervisor"]}
+{"id": "q106-p", "kind": "paraphrase", "text": "people say they hear themselves when talking to me", "gold": ["voice-echo"], "groups": ["tech", "supervisor"]}
+{"id": "q107-l", "kind": "lexical", "text": "How do I make fax work on Northwind Voice?", "gold": ["voice-fax"], "groups": ["tech", "supervisor"]}
+{"id": "q107-p", "kind": "paraphrase", "text": "the fax machine keeps failing halfway through", "gold": ["voice-fax"], "groups": ["tech", "supervisor"]}
+{"id": "q108-l", "kind": "lexical", "text": "What codecs does Northwind Voice support?", "gold": ["voice-codec"], "groups": ["tech", "supervisor"]}
+{"id": "q108-p", "kind": "paraphrase", "text": "calls to one number always fail with not acceptable", "gold": ["voice-codec"], "groups": ["tech", "supervisor"]}
+{"id": "q109-l", "kind": "lexical", "text": "What is the healthy optical power range?", "gold": ["optical-levels"], "groups": ["tech", "supervisor"]}
+{"id": "q109-p", "kind": "paraphrase", "text": "the fiber signal reading is really low on the diagnostics", "gold": ["optical-levels"], "groups": ["tech", "supervisor"]}
+{"id": "q110-l", "kind": "lexical", "text": "When should an ONT be replaced?", "gold": ["ont-replacement"], "groups": ["tech", "supervisor"]}
+{"id": "q110-p", "kind": "paraphrase", "text": "the fiber box itself seems dead even though the signal is fine", "gold": ["ont-replacement"], "groups": ["tech", "supervisor"]}
+{"id": "q111-l", "kind": "lexical", "text": "How do I re-push provisioning?", "gold": ["provisioning-reset"], "groups": ["tech", "supervisor"]}
+{"id": "q111-p", "kind": "paraphrase", "text": "they upgraded to a gig but still get the old speed", "gold": ["provisioning-reset"], "groups": ["tech", "supervisor"]}
+{"id": "q112-l", "kind": "lexical", "text": "How do I enable bridge mode?", "gold": ["bridge-mode"], "groups": ["tech", "supervisor"]}
+{"id": "q112-p", "kind": "paraphrase", "text": "they bought their own fancy router and want ours to stop doing wifi", "gold": ["bridge-mode"], "groups": ["tech", "supervisor"]}
+{"id": "q113-l", "kind": "lexical", "text": "Can customers on CGNAT forward ports?", "gold": ["cgnat"], "groups": ["tech", "supervisor"]}
+{"id": "q113-p", "kind": "paraphrase", "text": "their security camera app can't connect from outside the house", "gold": ["cgnat"], "groups": ["tech", "supervisor"]}
+{"id": "q114-l", "kind": "lexical", "text": "What IPv6 prefix size does Northwind delegate?", "gold": ["ipv6"], "groups": ["tech", "supervisor"]}
+{"id": "q114-p", "kind": "paraphrase", "text": "their router isn't getting the new style internet addresses", "gold": ["ipv6"], "groups": ["tech", "supervisor"]}
+{"id": "q115-l", "kind": "lexical", "text": "Why doesn't a swapped gateway get service?", "gold": ["mac-binding"], "groups": ["tech", "supervisor"]}
+{"id": "q115-p", "kind": "paraphrase", "text": "they plugged in a replacement box from the store and it won't connect", "gold": ["mac-binding"], "groups": ["tech", "supervisor"]}
+{"id": "q116-l", "kind": "lexical", "text": "How do I fix a gateway with no WAN address?", "gold": ["dhcp-lease"], "groups": ["tech", "supervisor"]}
+{"id": "q116-p", "kind": "paraphrase", "text": "the router says it has no internet address at all", "gold": ["dhcp-lease"], "groups": ["tech", "supervisor"]}
+{"id": "q117-l", "kind": "lexical", "text": "What are the technician appointment windows?", "gold": ["tech-visit-windows"], "groups": ["tier1"]}
+{"id": "q117-p", "kind": "paraphrase", "text": "what times can someone come out to the house", "gold": ["tech-visit-windows"], "groups": ["tier1"]}
+{"id": "q118-l", "kind": "lexical", "text": "How late can a visit be rescheduled?", "gold": ["reschedule-visit"], "groups": ["tier1"]}
+{"id": "q118-p", "kind": "paraphrase", "text": "something came up and they can't be home for the appointment", "gold": ["reschedule-visit"], "groups": ["tier1"]}
+{"id": "q119-l", "kind": "lexical", "text": "What is the missed appointment credit?", "gold": ["missed-appointment-credit"], "groups": ["tier1"]}
+{"id": "q119-p", "kind": "paraphrase", "text": "the installer never showed up yesterday and I took the day off", "gold": ["missed-appointment-credit"], "groups": ["tier1"]}
+{"id": "q120-l", "kind": "lexical", "text": "What should customers do before a technician visit?", "gold": ["visit-prep"], "groups": ["tier1"]}
+{"id": "q120-p", "kind": "paraphrase", "text": "anything I need to do before the tech arrives", "gold": ["visit-prep"], "groups": ["tier1"]}
+{"id": "q121-l", "kind": "lexical", "text": "How can customers verify a technician?", "gold": ["technician-id"], "groups": ["tier1"]}
+{"id": "q121-p", "kind": "paraphrase", "text": "someone knocked saying they're from the internet company, how do I know it's real", "gold": ["technician-id"], "groups": ["tier1"]}
+{"id": "q122-l", "kind": "lexical", "text": "How soon are repair visits available?", "gold": ["repair-sla"], "groups": ["tier1"]}
+{"id": "q122-p", "kind": "paraphrase", "text": "how quickly can you get someone here, I have no internet at all", "gold": ["repair-sla"], "groups": ["tier1"]}
+{"id": "q123-l", "kind": "lexical", "text": "What save offers are available by tenure?", "gold": ["save-offers"], "groups": ["retention", "supervisor"]}
+{"id": "q123-p", "kind": "paraphrase", "text": "customer is thinking of leaving, what can I offer them", "gold": ["save-offers"], "groups": ["retention", "supervisor"]}
+{"id": "q124-l", "kind": "lexical", "text": "How is a cancellation processed?", "gold": ["cancellation-process"], "groups": ["retention", "supervisor"]}
+{"id": "q124-p", "kind": "paraphrase", "text": "they just want to cancel and be done with it", "gold": ["cancellation-process"], "groups": ["retention", "supervisor"]}
+{"id": "q125-l", "kind": "lexical", "text": "Do we match competitor prices?", "gold": ["price-match"], "groups": ["retention", "supervisor"]}
+{"id": "q125-p", "kind": "paraphrase", "text": "the other company is offering a gig for fifty bucks", "gold": ["price-match"], "groups": ["retention", "supervisor"]}
+{"id": "q126-l", "kind": "lexical", "text": "How much is the early termination fee?", "gold": ["early-termination"], "groups": ["retention", "supervisor"]}
+{"id": "q126-p", "kind": "paraphrase", "text": "will it cost me money to get out of my deal early", "gold": ["early-termination"], "groups": ["retention", "supervisor"]}
+{"id": "q127-l", "kind": "lexical", "text": "When should retention escalate to a supervisor?", "gold": ["retention-escalation"], "groups": ["retention", "supervisor"]}
+{"id": "q127-p", "kind": "paraphrase", "text": "customer says they'll go to the news", "gold": ["retention-escalation"], "groups": ["retention", "supervisor"]}
+{"id": "q128-l", "kind": "lexical", "text": "What should tier 1 do when a customer asks to cancel?", "gold": ["cancel-routing"], "groups": ["tier1"]}
+{"id": "q128-p", "kind": "paraphrase", "text": "the caller says they want to stop their service", "gold": ["cancel-routing"], "groups": ["tier1"]}
+{"id": "q129-l", "kind": "lexical", "text": "How do customers move their service?", "gold": ["moving-service"], "groups": ["tier1"]}
+{"id": "q129-p", "kind": "paraphrase", "text": "we're relocating next month, can I take my internet with me", "gold": ["moving-service"], "groups": ["tier1"]}
+{"id": "q130-l", "kind": "lexical", "text": "Can service be paused seasonally?", "gold": ["seasonal-pause"], "groups": ["tier1"]}
+{"id": "q130-p", "kind": "paraphrase", "text": "we go south for the winter, can we stop paying while we're gone", "gold": ["seasonal-pause"], "groups": ["tier1"]}
+{"id": "q131-l", "kind": "lexical", "text": "How do agents verify a caller?", "gold": ["identity-verification"], "groups": ["tier1"]}
+{"id": "q131-p", "kind": "paraphrase", "text": "how do I know this person is really the account holder", "gold": ["identity-verification"], "groups": ["tier1"]}
+{"id": "q132-l", "kind": "lexical", "text": "How is an account PIN reset?", "gold": ["pin-reset"], "groups": ["tier1"]}
+{"id": "q132-p", "kind": "paraphrase", "text": "they forgot their security code for calling in", "gold": ["pin-reset"], "groups": ["tier1"]}
+{"id": "q133-l", "kind": "lexical", "text": "What can authorized users do?", "gold": ["authorized-users"], "groups": ["tier1"]}
+{"id": "q133-p", "kind": "paraphrase", "text": "can my wife call about the bill for me", "gold": ["authorized-users"], "groups": ["tier1"]}
+{"id": "q134-l", "kind": "lexical", "text": "How should agents handle card numbers?", "gold": ["pci-card-numbers"], "groups": ["tier1"]}
+{"id": "q134-p", "kind": "paraphrase", "text": "the customer just started reading me their credit card", "gold": ["pci-card-numbers"], "groups": ["tier1"]}
+{"id": "q135-l", "kind": "lexical", "text": "Are calls recorded?", "gold": ["recording-disclosure"], "groups": ["tier1"]}
+{"id": "q135-p", "kind": "paraphrase", "text": "is this conversation being taped", "gold": ["recording-disclosure"], "groups": ["tier1"]}
+{"id": "q136-l", "kind": "lexical", "text": "What are signs of account takeover?", "gold": ["account-takeover"], "groups": ["tier1"]}
+{"id": "q136-p", "kind": "paraphrase", "text": "the caller wants to change everything on the account right now and is really pushy", "gold": ["account-takeover"], "groups": ["tier1"]}
+{"id": "q137-l", "kind": "lexical", "text": "How is the account name changed?", "gold": ["name-change"], "groups": ["tier1"]}
+{"id": "q137-p", "kind": "paraphrase", "text": "I got married and want my new last name on the bill", "gold": ["name-change"], "groups": ["tier1"]}
+{"id": "q138-l", "kind": "lexical", "text": "How do customers update their email?", "gold": ["contact-update"], "groups": ["tier1"]}
+{"id": "q138-p", "kind": "paraphrase", "text": "I have a new cell number, put it on the account", "gold": ["contact-update"], "groups": ["tier1"]}
+{"id": "q139-l", "kind": "lexical", "text": "How fast must a regulator complaint be answered?", "gold": ["regulator-complaint"], "groups": ["supervisor"]}
+{"id": "q139-p", "kind": "paraphrase", "text": "we got a complaint through the FCC about this customer", "gold": ["regulator-complaint"], "groups": ["supervisor"]}
+{"id": "q140-l", "kind": "lexical", "text": "What is the supervisor goodwill credit limit?", "gold": ["goodwill-credit"], "groups": ["supervisor"]}
+{"id": "q140-p", "kind": "paraphrase", "text": "this customer has been through hell, how much can we do for them", "gold": ["goodwill-credit"], "groups": ["supervisor"]}
+{"id": "q141-l", "kind": "lexical", "text": "How is a deceased account holder's account handled?", "gold": ["deceased-holder"], "groups": ["supervisor"]}
+{"id": "q141-p", "kind": "paraphrase", "text": "the caller's father passed away and the service is in his name", "gold": ["deceased-holder"], "groups": ["supervisor"]}
+{"id": "q142-l", "kind": "lexical", "text": "How do I open a fraud investigation?", "gold": ["fraud-investigation"], "groups": ["supervisor"]}
+{"id": "q142-p", "kind": "paraphrase", "text": "I think the person on the line isn't really the customer", "gold": ["fraud-investigation"], "groups": ["supervisor"]}
+{"id": "q143-l", "kind": "lexical", "text": "Where do subpoenas go?", "gold": ["legal-hold"], "groups": ["supervisor"]}
+{"id": "q143-p", "kind": "paraphrase", "text": "someone says they're police and want the account info", "gold": ["legal-hold"], "groups": ["supervisor"]}
+{"id": "q144-l", "kind": "lexical", "text": "Who handles executive escalations?", "gold": ["executive-escalation"], "groups": ["supervisor"]}
+{"id": "q144-p", "kind": "paraphrase", "text": "customer emailed the CEO about us", "gold": ["executive-escalation"], "groups": ["supervisor"]}
+{"id": "q145-l", "kind": "lexical", "text": "How long does a new installation take?", "gold": ["new-install"], "groups": ["tier1"]}
+{"id": "q145-p", "kind": "paraphrase", "text": "how much of my day will the setup take", "gold": ["new-install"], "groups": ["tier1"]}
+{"id": "q146-l", "kind": "lexical", "text": "Who can use the self-install kit?", "gold": ["self-install"], "groups": ["tier1"]}
+{"id": "q146-p", "kind": "paraphrase", "text": "can I just set it up myself instead of having someone come", "gold": ["self-install"], "groups": ["tier1"]}
+{"id": "q147-l", "kind": "lexical", "text": "How do I check if an address can get fiber?", "gold": ["address-eligibility"], "groups": ["tier1"]}
+{"id": "q147-p", "kind": "paraphrase", "text": "is your internet available at my new apartment", "gold": ["address-eligibility"], "groups": ["tier1"]}
+{"id": "q148-l", "kind": "lexical", "text": "What do apartment installs need?", "gold": ["mdu-access"], "groups": ["tier1"]}
+{"id": "q148-p", "kind": "paraphrase", "text": "I live in a condo, will the tech need to get into the basement", "gold": ["mdu-access"], "groups": ["tier1"]}
+{"id": "q149-l", "kind": "lexical", "text": "Will the technician drill holes?", "gold": ["wall-drilling"], "groups": ["tier1"]}
+{"id": "q149-p", "kind": "paraphrase", "text": "are they going to put holes in my house", "gold": ["wall-drilling"], "groups": ["tier1"]}
+{"id": "q150-l", "kind": "lexical", "text": "How do I connect a smart TV to Wi-Fi?", "gold": ["device-smart-tv"], "groups": ["tier1"]}
+{"id": "q150-p", "kind": "paraphrase", "text": "a TV that says no internet in the apps", "gold": ["device-smart-tv"], "groups": ["tier1"]}
+{"id": "q151-l", "kind": "lexical", "text": "How do I connect a game console to Wi-Fi?", "gold": ["device-game-console"], "groups": ["tier1"]}
+{"id": "q151-p", "kind": "paraphrase", "text": "my kid's console won't go online", "gold": ["device-game-console"], "groups": ["tier1"]}
+{"id": "q152-l", "kind": "lexical", "text": "How do I connect a wireless printer to Wi-Fi?", "gold": ["device-wireless-printer"], "groups": ["tier1"]}
+{"id": "q152-p", "kind": "paraphrase", "text": "the printer disappeared from the laptop after we changed routers", "gold": ["device-wireless-printer"], "groups": ["tier1"]}
+{"id": "q153-l", "kind": "lexical", "text": "How do I connect a video doorbell to Wi-Fi?", "gold": ["device-video-doorbell"], "groups": ["tier1"]}
+{"id": "q153-p", "kind": "paraphrase", "text": "the doorbell camera keeps going offline", "gold": ["device-video-doorbell"], "groups": ["tier1"]}
+{"id": "q154-l", "kind": "lexical", "text": "How do I connect a smart thermostat to Wi-Fi?", "gold": ["device-smart-thermostat"], "groups": ["tier1"]}
+{"id": "q154-p", "kind": "paraphrase", "text": "the thermostat lost its connection after the router swap", "gold": ["device-smart-thermostat"], "groups": ["tier1"]}
+{"id": "q155-l", "kind": "lexical", "text": "How do I connect a baby monitor to Wi-Fi?", "gold": ["device-baby-monitor"], "groups": ["tier1"]}
+{"id": "q155-p", "kind": "paraphrase", "text": "the baby camera keeps freezing at night", "gold": ["device-baby-monitor"], "groups": ["tier1"]}
+{"id": "q156-l", "kind": "lexical", "text": "How do I connect a streaming stick to Wi-Fi?", "gold": ["device-streaming-stick"], "groups": ["tier1"]}
+{"id": "q156-p", "kind": "paraphrase", "text": "the little streaming thing behind the tv keeps buffering", "gold": ["device-streaming-stick"], "groups": ["tier1"]}
+{"id": "q157-l", "kind": "lexical", "text": "How do I connect a e-reader to Wi-Fi?", "gold": ["device-e-reader"], "groups": ["tier1"]}
+{"id": "q157-p", "kind": "paraphrase", "text": "my tablet for reading books won't download", "gold": ["device-e-reader"], "groups": ["tier1"]}
+{"id": "q158-l", "kind": "lexical", "text": "How do I use call waiting?", "gold": ["voice-call-waiting"], "groups": ["tier1"]}
+{"id": "q158-p", "kind": "paraphrase", "text": "I hear beeping in the middle of my calls", "gold": ["voice-call-waiting"], "groups": ["tier1"]}
+{"id": "q159-l", "kind": "lexical", "text": "How does three-way calling work?", "gold": ["voice-three-way"], "groups": ["tier1"]}
+{"id": "q159-p", "kind": "paraphrase", "text": "I want to add my sister to the call with my mom", "gold": ["voice-three-way"], "groups": ["tier1"]}
+{"id": "q160-l", "kind": "lexical", "text": "How do I reject anonymous calls?", "gold": ["voice-anonymous-reject"], "groups": ["tier1"]}
+{"id": "q160-p", "kind": "paraphrase", "text": "stop calls from private numbers", "gold": ["voice-anonymous-reject"], "groups": ["tier1"]}
+{"id": "q161-l", "kind": "lexical", "text": "How do customers turn on robocall filtering?", "gold": ["voice-robocall"], "groups": ["tier1"]}
+{"id": "q161-p", "kind": "paraphrase", "text": "I keep getting junk calls about my car warranty", "gold": ["voice-robocall"], "groups": ["tier1"]}
+{"id": "q162-l", "kind": "lexical", "text": "What is the international calling rate to Mexico?", "gold": ["voice-intl-mexico"], "groups": ["tier1"]}
+{"id": "q162-p", "kind": "paraphrase", "text": "how much to call my family back in Mexico from the home phone", "gold": ["voice-intl-mexico"], "groups": ["tier1"]}
+{"id": "q163-l", "kind": "lexical", "text": "What is the international calling rate to United Kingdom?", "gold": ["voice-intl-united-kingdom"], "groups": ["tier1"]}
+{"id": "q163-p", "kind": "paraphrase", "text": "how much to call my family back in United Kingdom from the home phone", "gold": ["voice-intl-united-kingdom"], "groups": ["tier1"]}
+{"id": "q164-l", "kind": "lexical", "text": "What is the international calling rate to India?", "gold": ["voice-intl-india"], "groups": ["tier1"]}
+{"id": "q164-p", "kind": "paraphrase", "text": "how much to call my family back in India from the home phone", "gold": ["voice-intl-india"], "groups": ["tier1"]}
+{"id": "q165-l", "kind": "lexical", "text": "What is the international calling rate to Philippines?", "gold": ["voice-intl-philippines"], "groups": ["tier1"]}
+{"id": "q165-p", "kind": "paraphrase", "text": "how much to call my family back in Philippines from the home phone", "gold": ["voice-intl-philippines"], "groups": ["tier1"]}
+{"id": "q166-l", "kind": "lexical", "text": "What is the international calling rate to Nigeria?", "gold": ["voice-intl-nigeria"], "groups": ["tier1"]}
+{"id": "q166-p", "kind": "paraphrase", "text": "how much to call my family back in Nigeria from the home phone", "gold": ["voice-intl-nigeria"], "groups": ["tier1"]}
+{"id": "q167-l", "kind": "lexical", "text": "How long do fiber cut repairs take?", "gold": ["fiber-cut"], "groups": ["tier1"]}
+{"id": "q167-p", "kind": "paraphrase", "text": "a crew digging down the road knocked out the internet", "gold": ["fiber-cut"], "groups": ["tier1"]}
+{"id": "q168-l", "kind": "lexical", "text": "How long does the ONT battery backup last?", "gold": ["home-power-outage"], "groups": ["tier1"]}
+{"id": "q168-p", "kind": "paraphrase", "text": "the power is out, will my home phone still work", "gold": ["home-power-outage"], "groups": ["tier1"]}
+{"id": "q169-l", "kind": "lexical", "text": "What should customers do about storm-damaged lines?", "gold": ["storm-damage"], "groups": ["tier1"]}
+{"id": "q169-p", "kind": "paraphrase", "text": "a tree took down the cable to our house in the storm", "gold": ["storm-damage"], "groups": ["tier1"]}
+{"id": "q170-l", "kind": "lexical", "text": "What happens with intermittent outages?", "gold": ["intermittent-outage"], "groups": ["tier1"]}
+{"id": "q170-p", "kind": "paraphrase", "text": "it goes out for a few minutes several times a day", "gold": ["intermittent-outage"], "groups": ["tier1"]}
+{"id": "q171-l", "kind": "lexical", "text": "How do relay calls work?", "gold": ["relay-services"], "groups": ["tier1"]}
+{"id": "q171-p", "kind": "paraphrase", "text": "there's an operator on the line typing for the customer", "gold": ["relay-services"], "groups": ["tier1"]}
+{"id": "q172-l", "kind": "lexical", "text": "Are Braille bills available?", "gold": ["accessible-bills"], "groups": ["tier1"]}
+{"id": "q172-p", "kind": "paraphrase", "text": "my grandmother can't read the small print on her statement", "gold": ["accessible-bills"], "groups": ["tier1"]}
+{"id": "q173-l", "kind": "lexical", "text": "Is accessible setup help free?", "gold": ["accessible-equipment"], "groups": ["tier1"]}
+{"id": "q173-p", "kind": "paraphrase", "text": "I'm in a wheelchair and can't reach behind the shelf to plug things in", "gold": ["accessible-equipment"], "groups": ["tier1"]}
+{"id": "q174-l", "kind": "lexical", "text": "How do medical-priority repairs work?", "gold": ["disability-priority"], "groups": ["tier1"]}
+{"id": "q174-p", "kind": "paraphrase", "text": "my husband's medical device needs the internet to report to his doctor", "gold": ["disability-priority"], "groups": ["tier1"]}
+{"id": "q175-l", "kind": "lexical", "text": "Who qualifies for Northwind Connect?", "gold": ["connect-program"], "groups": ["tier1"]}
+{"id": "q175-p", "kind": "paraphrase", "text": "is there a cheaper plan for families on food assistance", "gold": ["connect-program"], "groups": ["tier1"]}
+{"id": "q176-l", "kind": "lexical", "text": "Is there a military discount?", "gold": ["military-discount"], "groups": ["tier1"]}
+{"id": "q176-p", "kind": "paraphrase", "text": "I'm a vet, do you give anything off", "gold": ["military-discount"], "groups": ["tier1"]}
+{"id": "q177-l", "kind": "lexical", "text": "What is the senior discount?", "gold": ["senior-discount"], "groups": ["tier1"]}
+{"id": "q177-p", "kind": "paraphrase", "text": "my dad is 70, can he get a better price", "gold": ["senior-discount"], "groups": ["tier1"]}
+{"id": "q178-l", "kind": "lexical", "text": "How are tax-exempt accounts set up?", "gold": ["tax-exempt"], "groups": ["billing", "supervisor"]}
+{"id": "q178-p", "kind": "paraphrase", "text": "the church wants us to stop charging them sales tax", "gold": ["tax-exempt"], "groups": ["billing", "supervisor"]}
+{"id": "q179-l", "kind": "lexical", "text": "When are accounts sent to collections?", "gold": ["collections-handoff"], "groups": ["billing", "supervisor"]}
+{"id": "q179-p", "kind": "paraphrase", "text": "a collection agency called them about our bill", "gold": ["collections-handoff"], "groups": ["billing", "supervisor"]}
+{"id": "q180-l", "kind": "lexical", "text": "What happens when autopay fails twice?", "gold": ["autopay-failure"], "groups": ["billing", "supervisor"]}
+{"id": "q180-p", "kind": "paraphrase", "text": "they suddenly got charged ninety nine dollars for installation months later", "gold": ["autopay-failure"], "groups": ["billing", "supervisor"]}
+{"id": "q181-l", "kind": "lexical", "text": "Who approves balance write-offs?", "gold": ["write-off"], "groups": ["supervisor"]}
+{"id": "q181-p", "kind": "paraphrase", "text": "can we just erase what this customer owes", "gold": ["write-off"], "groups": ["supervisor"]}
+{"id": "q182-l", "kind": "lexical", "text": "How do I fix Wi-Fi channel congestion?", "gold": ["wifi-channel-analysis"], "groups": ["tech", "supervisor"]}
+{"id": "q182-p", "kind": "paraphrase", "text": "their apartment has dozens of networks and the wifi is terrible", "gold": ["wifi-channel-analysis"], "groups": ["tech", "supervisor"]}
+{"id": "q183-l", "kind": "lexical", "text": "What MTU should legacy DSL use?", "gold": ["mtu-pppoe"], "groups": ["tech", "supervisor"]}
+{"id": "q183-p", "kind": "paraphrase", "text": "some websites hang forever on their old DSL line", "gold": ["mtu-pppoe"], "groups": ["tech", "supervisor"]}
+{"id": "q184-l", "kind": "lexical", "text": "How do I collect a packet capture for a voice issue?", "gold": ["voice-remote-capture"], "groups": ["tech", "supervisor"]}
+{"id": "q184-p", "kind": "paraphrase", "text": "we need to see what's happening on the phone line during a bad call", "gold": ["voice-remote-capture"], "groups": ["tech", "supervisor"]}
+{"id": "q185-l", "kind": "lexical", "text": "How is node congestion confirmed?", "gold": ["node-congestion"], "groups": ["tech", "supervisor"]}
+{"id": "q185-p", "kind": "paraphrase", "text": "the whole neighborhood slows down every night", "gold": ["node-congestion"], "groups": ["tech", "supervisor"]}
+{"id": "q186-l", "kind": "lexical", "text": "What is the abusive caller policy?", "gold": ["abusive-caller"], "groups": ["supervisor"]}
+{"id": "q186-p", "kind": "paraphrase", "text": "the customer keeps screaming and swearing at my agent", "gold": ["abusive-caller"], "groups": ["supervisor"]}
+{"id": "q187-l", "kind": "lexical", "text": "How quickly must a promised callback happen?", "gold": ["callback-commitments"], "groups": ["supervisor"]}
+{"id": "q187-p", "kind": "paraphrase", "text": "I told the customer my manager would call them back", "gold": ["callback-commitments"], "groups": ["supervisor"]}
+{"id": "q188-l", "kind": "lexical", "text": "How many calls are scored for quality each month?", "gold": ["quality-calibration"], "groups": ["supervisor"]}
+{"id": "q188-p", "kind": "paraphrase", "text": "how are agent calls graded", "gold": ["quality-calibration"], "groups": ["supervisor"]}

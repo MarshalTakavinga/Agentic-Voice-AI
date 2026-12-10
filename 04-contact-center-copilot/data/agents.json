@@ -1,0 +1,10 @@
+{
+  "_comment": "Synthetic agent directory. Groups decide which articles and actions an agent can use; they are looked up server-side from the API key and never accepted from a request.",
+  "agents": [
+    {"id": "a.rivera", "name": "Ana Rivera", "groups": ["tier1"]},
+    {"id": "j.chen", "name": "Jordan Chen", "groups": ["tier1", "billing"]},
+    {"id": "m.okafor", "name": "Michael Okafor", "groups": ["tier1", "tech"]},
+    {"id": "s.patel", "name": "Sana Patel", "groups": ["tier1", "retention"]},
+    {"id": "l.nguyen", "name": "Linh Nguyen", "groups": ["tier1", "billing", "tech", "retention", "supervisor"]}
+  ]
+}
