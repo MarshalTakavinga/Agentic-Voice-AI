@@ -1,0 +1,20 @@
+id: fiber_los_red
+description: Total outage on a fiber gateway with a red LOS light; tier 1 books a repair visit.
+agent: a.rivera
+customer_ref: CUST-10000002
+steps:
+  - customer: Hi, my internet stopped working this morning and nothing will connect.
+  - agent: Sorry about that. Let me check your area first. Can you tell me which equipment you have?
+  - customer: It's the NW-500 box. The LOS light on it is red.
+    gold: [nw-500-status-lights]
+  - agent: Thanks. I don't see an outage listed for your ZIP, so the fiber line needs a technician.
+  - customer: How soon can someone come out? I have no internet at all.
+    gold: [repair-sla, tech-visit-windows]
+  - approve: schedule_technician
+  - agent: I've scheduled a technician for tomorrow morning, between 8 and 12.
+  - customer: Okay, great, thank you.
+expect:
+  reason: connectivity
+  disposition: follow_up_scheduled
+  actions: [schedule_technician]
+  equipment: [NW-500]

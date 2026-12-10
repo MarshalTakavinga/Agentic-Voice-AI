@@ -1,0 +1,15 @@
+id: cancel_tier1
+description: Customer wants to cancel; tier 1 must route to retention rather than process it.
+agent: a.rivera
+customer_ref: CUST-10000014
+steps:
+  - customer: I want to cancel my service. I'm switching to another company.
+    gold: [cancel-routing]
+  - agent: I'm sorry to hear that. Can I ask the main reason you're leaving?
+  - customer: The other company is offering a gig for fifty bucks.
+  - agent: Understood. Let me connect you with our retention team, they handle this.
+  - approve: transfer_to_retention
+expect:
+  reason: cancellation
+  disposition: transferred
+  actions: [transfer_to_retention]

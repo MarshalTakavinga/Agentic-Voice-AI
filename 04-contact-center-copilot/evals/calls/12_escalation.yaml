@@ -1,0 +1,16 @@
+id: escalation
+description: A frustrated repeat caller with slow speeds escalates to a supervisor.
+agent: a.rivera
+customer_ref: CUST-10000045
+steps:
+  - customer: My internet is crawling, pages take forever to load. This is the third time I've called!
+    gold: [slow-speeds]
+  - agent: I'm sorry. Could you run a wired speed test for me?
+  - customer: This is ridiculous and unacceptable. I'm so frustrated with you people.
+  - customer: I want to talk to a supervisor right now.
+  - approve: escalate_supervisor
+expect:
+  reason: connectivity
+  disposition: escalated
+  actions: [escalate_supervisor]
+  alerts: [escalation]

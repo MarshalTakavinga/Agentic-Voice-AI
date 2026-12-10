@@ -1,0 +1,17 @@
+id: plan_question
+description: Plan price and upgrade question, answered from the plan articles.
+agent: a.rivera
+customer_ref: CUST-10000030
+steps:
+  - customer: How much does the Fiber 2 Gig plan cost per month?
+    gold: [plan-fiber-2-gig]
+  - agent: It's ninety-five dollars a month before taxes and fees.
+  - customer: Is there a fee to switch to Fiber 2 Gig from what I have now?
+    gold: [plan-fiber-2-gig-change]
+  - agent: No fee to upgrade, and it takes effect within fifteen minutes.
+  - customer: Great, thanks, that helps. I'll do it in the app.
+expect:
+  reason: plans
+  disposition: resolved
+  actions: []
+  plans: [Fiber 2 Gig]

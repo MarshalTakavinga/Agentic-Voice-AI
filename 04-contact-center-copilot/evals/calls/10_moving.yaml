@@ -1,0 +1,18 @@
+id: moving
+description: Customer relocating; eligibility check and an install at the new address.
+agent: a.rivera
+customer_ref: CUST-10000033
+steps:
+  - customer: We're moving to a new address next month. Can I move my service there?
+    gold: [moving-service]
+  - agent: Yes, if fiber is available there. What's the new address?
+  - customer: It's an apartment building downtown. Will the technician need access to the building?
+    gold: [mdu-access]
+  - agent: Yes, the property manager needs to arrange access to the telecom room.
+  - approve: schedule_technician
+  - agent: I'll book the installation at the new address for the day before your move.
+  - customer: Perfect, thanks.
+expect:
+  reason: moving
+  disposition: follow_up_scheduled
+  actions: [schedule_technician]

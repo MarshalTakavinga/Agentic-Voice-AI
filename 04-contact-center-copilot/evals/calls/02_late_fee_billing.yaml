@@ -1,0 +1,19 @@
+id: late_fee_billing
+description: A billing specialist waives a first late fee within their credit authority.
+agent: j.chen
+customer_ref: CUST-10000005
+steps:
+  - customer: There's an extra ten dollar charge on my bill. I think it's a late fee?
+    gold: [late-fee]
+  - agent: I see a late fee from last cycle. Have you had any other late payments this year?
+  - customer: No, it was the first time. Can you take off the late charge as a one-time courtesy?
+    gold: [late-fee-waiver]
+  - approve: apply_credit
+    amount: 10
+  - agent: I've applied a ten dollar credit, it will show on your next bill.
+  - customer: Perfect, thanks, that helps.
+expect:
+  reason: billing
+  disposition: resolved
+  actions: [apply_credit]
+  amounts: []

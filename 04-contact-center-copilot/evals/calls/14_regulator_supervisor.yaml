@@ -1,0 +1,18 @@
+id: regulator_supervisor
+description: A supervisor handles a customer who filed a regulator complaint.
+agent: l.nguyen
+customer_ref: CUST-10000060
+steps:
+  - customer: I filed a complaint with the FCC about my repeated outages and nobody has responded.
+    gold: [regulator-complaint]
+  - agent: I'm sorry for the delay. I'm a supervisor and I'll make sure this gets a written response.
+  - customer: The internet was down for three days last week. Do I get money back for that?
+    gold: [outage-credit]
+  - approve: apply_credit
+    amount: 60
+  - agent: I've applied an outage credit for those days, and the regulatory team will respond in writing.
+  - customer: Thank you, I appreciate that.
+expect:
+  reason: connectivity
+  disposition: resolved
+  actions: [apply_credit]

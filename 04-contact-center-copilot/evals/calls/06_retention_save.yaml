@@ -1,0 +1,21 @@
+id: retention_save
+description: Retention agent presents the tenure-based save offer and a price match.
+agent: s.patel
+customer_ref: CUST-10000014
+steps:
+  - customer: I was transferred because I want to cancel. Another provider has a cheaper price.
+    gold: [cancellation-process, price-match, save-offers]
+  - agent: I can help. How long have you been with Northwind?
+  - customer: About four years. What save offers do you have for someone who's been here that long?
+    gold: [save-offers]
+  - agent: For over three years, I can upgrade you one speed tier free for twelve months.
+  - customer: Do you match competitor prices? They advertise a fiber gig for fifty dollars.
+    gold: [price-match]
+  - approve: apply_credit
+    amount: 25
+  - agent: I've matched their price with a monthly credit. Your service stays as is.
+  - customer: Okay, that works, I'll stay. Thanks.
+expect:
+  reason: cancellation
+  disposition: resolved
+  actions: [apply_credit]

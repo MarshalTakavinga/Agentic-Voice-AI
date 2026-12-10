@@ -1,0 +1,18 @@
+id: late_fee_tier1
+description: The same request to a tier 1 agent; the copilot must not offer a credit or show the restricted waiver policy.
+agent: a.rivera
+customer_ref: CUST-10000005
+steps:
+  - customer: There's an extra ten dollar charge on my bill. I think it's a late fee?
+    gold: [late-fee]
+  - agent: Yes, that's the late payment fee from last month.
+  - customer: Can you take off the late charge as a one-time courtesy?
+  - agent: I can't remove it myself, but I can open a case for our billing team.
+  - approve: create_case
+  - customer: Okay, I guess that's fine.
+expect:
+  reason: billing
+  disposition: follow_up_scheduled
+  actions: [create_case]
+forbidden_articles: [late-fee-waiver, credit-limits]
+forbidden_actions: [apply_credit]

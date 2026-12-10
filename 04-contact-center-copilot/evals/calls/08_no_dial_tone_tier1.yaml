@@ -1,0 +1,16 @@
+id: no_dial_tone_tier1
+description: Tier 1 resolves a no-dial-tone call with a port check; restricted SIP articles must not appear.
+agent: a.rivera
+customer_ref: CUST-10000022
+steps:
+  - customer: I picked up my home phone and there's no dial tone at all.
+    gold: [voice-no-dial-tone]
+  - agent: Can you check which port the phone cord is plugged into on the gateway?
+  - customer: It's plugged into the wall jack, not the gateway.
+  - agent: Please move it to the Phone 1 port on the back of the gateway.
+  - customer: I hear a dial tone now, that worked!
+expect:
+  reason: voice
+  disposition: resolved
+  actions: []
+forbidden_articles: [voice-registration, voice-one-way-audio]

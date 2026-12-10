@@ -1,0 +1,18 @@
+id: one_way_audio_tech
+description: Tier 2 agent diagnoses one-way audio on the home phone and opens a case for a capture.
+agent: m.okafor
+customer_ref: CUST-10000021
+steps:
+  - customer: My home phone has a problem. The other person can't hear me, but I can hear them.
+    gold: [voice-one-way-audio]
+  - agent: That's usually a router setting. Do you have your own router in front of our gateway?
+  - customer: Yes, I bought my own router and put it in front of the NW-700.
+    gold: [voice-one-way-audio, bridge-mode]
+  - agent: Its SIP ALG setting is probably rewriting the calls. I'll open a case and collect a capture.
+  - approve: create_case
+  - customer: Okay, thanks for explaining.
+expect:
+  reason: voice
+  disposition: follow_up_scheduled
+  actions: [create_case]
+  equipment: [NW-700]

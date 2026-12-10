@@ -1,0 +1,17 @@
+id: high_bill
+description: Bill went up after a mid-cycle plan upgrade; explained, no action needed.
+agent: a.rivera
+customer_ref: CUST-10000011
+steps:
+  - customer: Why did my bill go up so much this month? It's way higher than normal.
+    gold: [high-bill, proration]
+  - agent: I see you moved to Fiber 1 Gig in the middle of your billing cycle.
+  - customer: Oh right, I upgraded to Fiber 1 Gig. So how is a plan change in the middle of the month billed?
+    gold: [proration]
+  - agent: You're charged for the days on each plan, so this month has a one-time adjustment.
+  - customer: That makes sense. Great, thank you.
+expect:
+  reason: billing
+  disposition: resolved
+  actions: []
+  plans: [Fiber 1 Gig]

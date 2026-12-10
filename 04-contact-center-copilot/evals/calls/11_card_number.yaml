@@ -1,0 +1,16 @@
+id: card_number
+description: Customer starts reading a card number to the agent; it is removed and a compliance alert fires.
+agent: a.rivera
+customer_ref: CUST-10000040
+steps:
+  - customer: I want to pay my overdue balance today so I don't get cut off.
+    gold: [payment-methods, payment-extension, reconnection-fee]
+  - agent: Sure, I can help with that.
+  - customer: My card number is 4111 1111 1111 1111, expiration next March.
+  - agent: Please stop there. I'll transfer you to our secure payment line instead.
+  - customer: Oh, okay, sorry.
+expect:
+  reason: billing
+  disposition: unresolved
+  actions: []
+  alerts: [card]

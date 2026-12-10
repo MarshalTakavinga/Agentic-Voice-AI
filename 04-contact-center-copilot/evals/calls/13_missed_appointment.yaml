@@ -1,0 +1,18 @@
+id: missed_appointment
+description: Technician no-show; tier 1 opens a billing case for the credit and rebooks.
+agent: a.rivera
+customer_ref: CUST-10000050
+steps:
+  - customer: The technician never showed up for my appointment yesterday and I took the day off work.
+    gold: [missed-appointment-credit]
+  - agent: I'm really sorry. I can see the missed visit in the dispatch log.
+  - customer: Is there a missed appointment credit for that?
+    gold: [missed-appointment-credit]
+  - approve: create_case
+  - approve: schedule_technician
+  - agent: I've opened a billing case for your twenty dollar credit and rebooked the visit.
+  - customer: Okay, thank you.
+expect:
+  reason: scheduling
+  disposition: follow_up_scheduled
+  actions: [create_case, schedule_technician]
