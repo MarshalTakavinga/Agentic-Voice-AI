@@ -1,0 +1,249 @@
+{
+  "$defs": {
+    "ActionTaken": {
+      "properties": {
+        "action": {
+          "title": "Action",
+          "type": "string"
+        },
+        "reference": {
+          "title": "Reference",
+          "type": "string"
+        },
+        "detail": {
+          "default": "",
+          "title": "Detail",
+          "type": "string"
+        }
+      },
+      "required": [
+        "action",
+        "reference"
+      ],
+      "title": "ActionTaken",
+      "type": "object"
+    },
+    "ArticleRef": {
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title"
+      ],
+      "title": "ArticleRef",
+      "type": "object"
+    },
+    "Entities": {
+      "properties": {
+        "equipment": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Equipment",
+          "type": "array"
+        },
+        "plans": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Plans",
+          "type": "array"
+        },
+        "sip_codes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sip Codes",
+          "type": "array"
+        },
+        "amounts": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Amounts",
+          "type": "array"
+        }
+      },
+      "title": "Entities",
+      "type": "object"
+    },
+    "Sentiment": {
+      "properties": {
+        "start": {
+          "maximum": 1,
+          "minimum": -1,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "maximum": 1,
+          "minimum": -1,
+          "title": "End",
+          "type": "number"
+        },
+        "trend": {
+          "enum": [
+            "improved",
+            "worsened",
+            "steady"
+          ],
+          "title": "Trend",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "trend"
+      ],
+      "title": "Sentiment",
+      "type": "object"
+    }
+  },
+  "description": "After-call summary, schema version 1.0.",
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "session_id": {
+      "title": "Session Id",
+      "type": "string"
+    },
+    "agent_id": {
+      "title": "Agent Id",
+      "type": "string"
+    },
+    "customer_ref": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Customer Ref"
+    },
+    "segments": {
+      "minimum": 0,
+      "title": "Segments",
+      "type": "integer"
+    },
+    "reason": {
+      "enum": [
+        "connectivity",
+        "equipment",
+        "billing",
+        "plans",
+        "scheduling",
+        "cancellation",
+        "voice",
+        "account",
+        "moving",
+        "other"
+      ],
+      "title": "Reason",
+      "type": "string"
+    },
+    "secondary_reasons": {
+      "items": {
+        "enum": [
+          "connectivity",
+          "equipment",
+          "billing",
+          "plans",
+          "scheduling",
+          "cancellation",
+          "voice",
+          "account",
+          "moving",
+          "other"
+        ],
+        "type": "string"
+      },
+      "title": "Secondary Reasons",
+      "type": "array"
+    },
+    "disposition": {
+      "enum": [
+        "resolved",
+        "follow_up_scheduled",
+        "transferred",
+        "escalated",
+        "unresolved"
+      ],
+      "title": "Disposition",
+      "type": "string"
+    },
+    "actions": {
+      "items": {
+        "$ref": "#/$defs/ActionTaken"
+      },
+      "title": "Actions",
+      "type": "array"
+    },
+    "agent_commitments": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 10,
+      "title": "Agent Commitments",
+      "type": "array"
+    },
+    "entities": {
+      "$ref": "#/$defs/Entities"
+    },
+    "articles_used": {
+      "items": {
+        "$ref": "#/$defs/ArticleRef"
+      },
+      "title": "Articles Used",
+      "type": "array"
+    },
+    "sentiment": {
+      "$ref": "#/$defs/Sentiment"
+    },
+    "escalation_flagged": {
+      "default": false,
+      "title": "Escalation Flagged",
+      "type": "boolean"
+    },
+    "notes": {
+      "maxLength": 800,
+      "title": "Notes",
+      "type": "string"
+    },
+    "notes_source": {
+      "default": "template",
+      "enum": [
+        "template",
+        "llm"
+      ],
+      "title": "Notes Source",
+      "type": "string"
+    }
+  },
+  "required": [
+    "session_id",
+    "agent_id",
+    "segments",
+    "reason",
+    "disposition",
+    "sentiment",
+    "notes"
+  ],
+  "title": "Summary",
+  "type": "object"
+}

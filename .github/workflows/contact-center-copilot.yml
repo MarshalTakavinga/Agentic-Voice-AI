@@ -1,0 +1,108 @@
+name: 04-contact-center-copilot
+
+on:
+  push:
+    branches: [main]
+    paths: ["04-contact-center-copilot/**", ".github/workflows/contact-center-copilot.yml"]
+  pull_request:
+    paths: ["04-contact-center-copilot/**", ".github/workflows/contact-center-copilot.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: contact-center-copilot-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    working-directory: 04-contact-center-copilot
+
+env:
+  COPILOT_LOG_LEVEL: WARNING
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.12", "3.13"]
+    services:
+      # The pgvector store is tested for real: permission filtering in SQL, search and the
+      # retrieval eval all run against this database.
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 2s --health-retries 30
+    env:
+      COPILOT_TEST_PG_DSN: postgresql://postgres:postgres@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: 04-contact-center-copilot/requirements.lock
+      - name: Install
+        run: pip install -r requirements.lock && pip install -e ".[dev,pg]"
+      - name: Lint
+        run: ruff check . && ruff format --check .
+      - name: Tests (including pgvector)
+        run: pytest --cov=copilot --cov-report=xml --cov-fail-under=90
+      - name: Evals, in-memory store (gated)
+        run: copilot eval --gate --out evals/ci_report.md
+      - name: Evals, pgvector store (gated)
+        run: copilot eval --gate --store pgvector --pg-dsn "$COPILOT_TEST_PG_DSN" --out evals/ci_pgvector_report.md
+      - name: Publish report to the run summary
+        if: matrix.python-version == '3.13'
+        run: cat evals/ci_report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: matrix.python-version == '3.13'
+        with:
+          name: contact-center-copilot-reports
+          path: |
+            04-contact-center-copilot/coverage.xml
+            04-contact-center-copilot/evals/ci_report.md
+            04-contact-center-copilot/evals/ci_pgvector_report.md
+
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install bandit pip-audit
+      - name: SAST (bandit)
+        run: bandit -r copilot -ll
+      - name: Dependency audit (pip-audit)
+        run: pip-audit -r requirements.lock
+
+  container:
+    runs-on: ubuntu-latest
+    needs: [test]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t copilot:ci .
+      - name: Smoke test (cited suggestion over HTTP)
+        run: |
+          docker run -d --name svc -p 8000:8000 copilot:ci
+          for i in $(seq 1 30); do curl -fsS localhost:8000/health/ready && break; sleep 1; done
+          sid=$(curl -fsS -X POST localhost:8000/v1/sessions -H "X-API-Key: local-a.rivera" \
+            -H "content-type: application/json" -d '{"customer_ref":"CUST-10000002"}' | jq -r .session_id)
+          curl -fsS -X POST "localhost:8000/v1/sessions/$sid/segments" -H "X-API-Key: local-a.rivera" \
+            -H "content-type: application/json" \
+            -d '{"speaker":"customer","text":"The LOS light on my NW-500 is red"}' \
+            | jq -e '.suggestions[0].kind == "reply" and .suggestions[0].citations[0].article_id == "KB-1006"'
+      - name: Image scan (Trivy)
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          image-ref: copilot:ci
+          severity: CRITICAL,HIGH
+          ignore-unfixed: true
+          exit-code: "1"

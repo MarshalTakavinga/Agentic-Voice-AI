@@ -1,0 +1,26 @@
+# Copilot API on PostgreSQL + pgvector.
+#   docker compose up --build -d     then open http://localhost:8000/docs
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: copilot
+    ports: ["5432:5432"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 2s
+      retries: 30
+
+  api:
+    build: .
+    env_file: [.env]
+    environment:
+      COPILOT_STORE: pgvector
+      COPILOT_PG_DSN: postgresql://postgres:postgres@db:5432/copilot
+    ports: ["8000:8000"]
+    depends_on:
+      db:
+        condition: service_healthy
+    read_only: true
+    tmpfs: [/tmp]
