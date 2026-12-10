@@ -256,7 +256,7 @@ def test_home_lists_all_ten_projects():
     at = AppTest.from_file(APP, default_timeout=60).run()
     assert not at.exception
     text = " ".join(m.value for m in at.markdown) + " ".join(c.value for c in at.caption)
-    assert "10 · Smart Call Router" in text and text.count("Planned") == 7
+    assert "10 · Smart Call Router" in text and text.count("Planned") == 6
     assert any(link.label == "03 · Voice Agent Evals" for link in at.get("page_link"))
 
 
@@ -283,3 +283,45 @@ def test_evals_page_never_enables_the_llm_planner():
     s = _ivr_settings()
     assert s.nlu_provider == "rules" and not s.planner_enabled
     assert s.anthropic_api_key.get_secret_value() == ""
+
+
+# ------------------------------------------------------------------ Contact Center Copilot
+def test_copilot_replay_call_end_to_end():
+    at = _page("copilot")
+    at.selectbox[0].select("fiber_los_red").run()
+    _button(at, "Play to the end").click().run()
+    assert not at.exception, at.exception
+    assert any(e.label.startswith("KB-1006") for e in at.expander)
+    assert any("Approved" in s.value for s in at.success)
+    _button(at, "End call and summarize").click().run()
+    metrics = {m.label: m.value for m in at.metric}
+    assert metrics["Reason"] == "connectivity" and metrics["Disposition"] == "follow up scheduled"
+
+
+def test_copilot_step_by_step_and_restart():
+    at = _page("copilot")
+    at.selectbox[0].select("card_number").run()
+    for _ in range(3):
+        _button(at, "Next turn").click().run()
+    assert not at.exception, at.exception
+    assert any("card number" in m.value for m in at.markdown)
+    assert any("[CARD]" in m.value for m in at.markdown)
+    _button(at, "Restart call").click().run()
+    assert any(i.value == "No turns yet." for i in at.info)
+
+
+def test_copilot_typed_call_and_approval_policy():
+    at = _page("copilot", cp_mode="⌨️ Type a call")
+    at.selectbox[0].select("j.chen").run()
+    at.text_input[0].input("When can a late fee be waived?")
+    at.button[0].click().run()  # the form's Send button
+    assert not at.exception, at.exception
+    _button(at, "Approve").click().run()  # apply_credit at the default $10 (limit $50)
+    assert any("Approved" in s.value for s in at.success)
+
+
+def test_copilot_search_differs_by_team():
+    at = _page("copilot")
+    tables = [d.value for d in at.dataframe]
+    tier1, billing = set(tables[0]["article"]), set(tables[1]["article"])
+    assert "Late fee waiver policy" in billing and "Late fee waiver policy" not in tier1

@@ -12,7 +12,13 @@ from pathlib import Path
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parent.parent
-for project in ("demo", "01-agentic-voice-ivr", "02-sip-call-doctor", "03-voice-agent-evals"):
+for project in (
+    "demo",
+    "01-agentic-voice-ivr",
+    "02-sip-call-doctor",
+    "03-voice-agent-evals",
+    "04-contact-center-copilot",
+):
     path = str(ROOT / project)
     if path not in sys.path:
         sys.path.insert(0, path)
@@ -26,6 +32,7 @@ PROJECT_PACKAGES = {
     "app": ROOT / "01-agentic-voice-ivr" / "app",
     "sipdoc": ROOT / "02-sip-call-doctor" / "sipdoc",
     "vae": ROOT / "03-voice-agent-evals" / "vae",
+    "copilot": ROOT / "04-contact-center-copilot" / "copilot",
 }
 
 
@@ -45,7 +52,7 @@ if _loaded_code()["fingerprint"] != _current:
     from prometheus_client import REGISTRY
 
     for collector in list(REGISTRY._collector_to_names):  # metrics re-register on import
-        if any(n.startswith(("ivr_", "sipdoc_")) for n in REGISTRY._collector_to_names[collector]):
+        if any(n.startswith(("ivr_", "sipdoc_", "copilot_")) for n in REGISTRY._collector_to_names[collector]):
             REGISTRY.unregister(collector)
     for name in [m for m in sys.modules if m.split(".")[0] in PROJECT_PACKAGES]:
         del sys.modules[name]
@@ -63,6 +70,7 @@ nav = st.navigation(
         st.Page(HERE / "views" / "ivr.py", title="Agentic Voice IVR", icon="📞"),
         st.Page(HERE / "views" / "sip_doctor.py", title="SIP Call Doctor", icon="🩺"),
         st.Page(HERE / "views" / "evals.py", title="Voice Agent Evals", icon="🧪"),
+        st.Page(HERE / "views" / "copilot.py", title="Contact Center Copilot", icon="🧑‍💼"),
     ]
 )
 nav.run()

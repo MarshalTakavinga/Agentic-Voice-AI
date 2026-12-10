@@ -2,12 +2,13 @@
 
 **Live:** [agentic-voice-ai.streamlit.app](https://agentic-voice-ai.streamlit.app)
 
-A Streamlit app that runs projects **01 (Agentic Voice IVR)** and **02 (SIP Call Doctor)** live in the browser. Everything runs in-process on synthetic data with no cloud accounts and no real calls. An API key is optional: it enables the Claude planner (below).
+A Streamlit app that runs projects **01 (Agentic Voice IVR)**, **02 (SIP Call Doctor)**, **03 (Voice Agent Evals)** and **04 (Contact Center Copilot)** live in the browser. Everything runs in-process on synthetic data with no cloud accounts and no real calls. An API key is optional: it enables the Claude planner (below).
 
 | Page | What you can do |
 |---|---|
 | **Agentic Voice IVR** | **Voice call mode:** dial in, speak through your microphone, hear the agent answer, and key digits on a DTMF keypad. **Text chat mode** is also available. The agent's state, tool audit trail and warm-transfer packet update every turn. |
 | **SIP Call Doctor** | Pick one of 10 labeled sample captures or upload your own `.pcap`. See the SIP ladder diagram, packet-cited findings, root cause, next steps and RTP statistics. |
+| **Contact Center Copilot** | Replay one of 14 scripted support calls turn by turn, or type your own as a tier 1 agent, a billing specialist, a retention agent or a supervisor. See cited suggestions with the article sentences they quote, approve or dismiss actions (credit limits enforced), end the call for a validated summary, and compare what the same search returns for different teams. The demo uses the deterministic composer, so it never spends LLM budget. |
 
 ## How voice mode works
 
@@ -66,7 +67,7 @@ Free apps go to sleep after a period without visitors and wake up in under a min
 
 ## How it's built
 
-* The app adds `01-agentic-voice-ivr/` and `02-sip-call-doctor/` to `sys.path` and calls their code directly. It doesn't use a separate copy, so the demo always reflects the tested code.
+* The app adds the project folders (`01-agentic-voice-ivr/` to `04-contact-center-copilot/`) to `sys.path` and calls their code directly. It doesn't use a separate copy, so the demo always reflects the tested code.
 * Each browser session gets its own IVR service and call state.
 * Uploaded captures go to a temporary file that is deleted right after analysis.
 * SIP ladders are rendered with Mermaid in the browser; a plain-text ladder is always available underneath.
@@ -77,4 +78,4 @@ Free apps go to sleep after a period without visitors and wake up in under a min
 pytest demo/tests
 ```
 
-Headless tests drive the real app with Streamlit's `AppTest`. They dial a voice call and complete a verified balance check on the DTMF keypad (checking that each reply goes to speech), run text-chat calls and an escalation, and check that every sample capture's diagnosis matches its label. Planner tests check the off state and a scripted Claude turn (no network), including the cost display. Unit tests cover WAV decoding and resampling, silence handling, the TTS fallback and script-safe escaping. The speech model and TTS service are stubbed in tests. The `demo` workflow runs these, boots the server, and audits dependencies on every change.
+Headless tests drive the real app with Streamlit's `AppTest`. They dial a voice call and complete a verified balance check on the DTMF keypad (checking that each reply goes to speech), run text-chat calls and an escalation, and check that every sample capture's diagnosis matches its label. Copilot tests replay a call to its summary, step through the card-number call, approve a credit as a billing agent, and check that a tier 1 search never shows a billing-only article. Planner tests check the off state and a scripted Claude turn (no network), including the cost display. Unit tests cover WAV decoding and resampling, silence handling, the TTS fallback and script-safe escaping. The speech model and TTS service are stubbed in tests. The `demo` workflow runs these, boots the server, and audits dependencies on every change.

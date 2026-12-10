@@ -5,7 +5,7 @@ REPO = "https://github.com/MarshalTakavinga/Agentic-Voice-AI"
 st.title("Agentic Voice AI")
 st.markdown("#### AI agents that are safe to put on a phone line, and the tooling to debug the phone line too.")
 st.markdown(
-    "This demo runs two projects from the portfolio live in your browser. Both use "
+    "This demo runs the built projects from the portfolio live in your browser. All of them use "
     "**synthetic data only**; no real customers, calls or accounts are involved."
 )
 
@@ -30,6 +30,17 @@ with right, st.container(border=True):
         "**Watch for:** every claim cites a finding ID, and every finding cites packet evidence."
     )
     st.page_link("views/sip_doctor.py", label="Open the SIP Call Doctor demo", icon="➡️")
+
+with st.container(border=True):
+    st.subheader("🧑‍💼 Contact Center Copilot")
+    st.markdown(
+        "Replay a support call or type one, as a tier 1 agent, a billing specialist or a supervisor. "
+        "The copilot suggests answers quoted from the knowledge base, proposes actions you approve, "
+        "and writes the after-call summary.\n\n"
+        "**Watch for:** the same question gets different articles for different teams, every answer "
+        "shows the sentences it came from, and the copilot stays quiet when it isn't sure."
+    )
+    st.page_link("views/copilot.py", label="Open the Copilot demo", icon="➡️")
 
 st.divider()
 st.markdown("##### The portfolio")
@@ -59,7 +70,13 @@ PROJECTS = [
         "✅ Milestone 1",
         "views/evals.py",
     ),
-    ("04", "Contact Center Copilot", "Real-time agent assist with permission-aware cited RAG", "Planned", None),
+    (
+        "04",
+        "Contact Center Copilot",
+        "Real-time agent assist: permission-aware cited answers, approved actions, call summaries",
+        "✅ Milestone 1",
+        "views/copilot.py",
+    ),
     ("05", "Voice PII Guard", "Redacts PII across audio, transcripts, logs and LLM tool payloads", "Planned", None),
     (
         "06",
