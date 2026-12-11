@@ -47,15 +47,16 @@ flowchart LR
 $ piiguard redact "it's my visa, four one one one, one one one one, one one one one, one one one one, expires oh three twenty eight, code four five six"
 it's my visa, [CREDIT_CARD], expires [CARD_EXPIRY], code [CVV]
 
-$ make demo-call        # 55 s dual-channel sample call (synthesized speech, exact word times)
-thanks for calling northwind fiber, how can I help
-hi I want to pay my bill, my account number is [ACCOUNT_NUMBER]
-sure, and how would you like to pay
-on my visa, [CREDIT_CARD] it expires [CARD_EXPIRY] and the security code is [CVV]
-thank you, I'm moving you to our secure payment line now
-great, and you can text the receipt to [PHONE]
+$ make demo-call        # 30 s dual-channel sample call (neural TTS voices, see data/samples)
+Thanks for calling Northwind Fiber. How can I help you today?
+Hi, I'd like to pay my bill. My account number is [ACCOUNT_NUMBER].
+Sure, I can help with that. How would you like to pay?
+On my visa. It's [CREDIT_CARD]. It expires [CARD_EXPIRY], and the security code is [CVV].
+Thank you. I'm going to move you to our secure payment line now.
+Great. And you can text the receipt to [PHONE].
+Will do. Thanks for calling!
 
-5 audio ranges, 21.9s
+5 audio ranges, 9.5s
 wrote redacted/sample_call.redacted.wav      # customer channel toned out, agent channel untouched
 ```
 
@@ -134,7 +135,7 @@ client.messages.create(messages=redact_messages(messages), ...)
 |---|---|
 | Detection engine, policies, transcripts, audio, middleware, API | **Built and tested** (88 tests, 96.7% coverage) |
 | Amazon Transcribe and Whisper transcript formats | **Tested on hand-built documents** in each documented shape; not yet on output from a live Transcribe job |
-| Audio redaction | **Tested** on a synthesized dual-channel call (espeak-ng, word by word, so the timestamps are exact) and on tones checked by FFT |
+| Audio redaction | **Tested** on a synthesized dual-channel call (Piper neural TTS, LibriTTS voices) and on tones checked by FFT. Each sensitive item was synthesized as its own phrase, so its position in the audio is exact; other word times are interpolated, like real ASR timestamps |
 | Presidio comparison | **Run** here and in CI with `en_core_web_sm`; a larger spaCy model would score Presidio's NER higher |
 | Real caller speech | **Not tested.** No real recordings are used anywhere in this repo |
 | Docker image | Built and smoke-tested in CI; the installed package was run outside the source tree here |

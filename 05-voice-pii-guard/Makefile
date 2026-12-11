@@ -33,8 +33,10 @@ bench:
 corpus:
 	python scripts/generate_corpus.py
 
+# Needs: pip install piper-tts scipy, and the voice from
+# https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-en-us-libritts-high.tar.gz
 sample:
-	python scripts/make_sample_call.py
+	python scripts/make_sample_call.py --voice $(VOICE)
 
 demo-call:
 	piiguard transcript data/samples/sample_call.json --audio data/samples/sample_call.wav --channel 1

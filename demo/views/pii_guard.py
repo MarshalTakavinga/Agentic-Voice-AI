@@ -102,8 +102,8 @@ with tab_text:
 
 with tab_audio:
     st.markdown(
-        "A 55-second dual-channel call (agent left, customer right). The speech was synthesized "
-        "word by word, so the word timestamps are exact. Redaction replaces the customer's "
+        "A 30-second dual-channel call (agent left, customer right), voiced with neural "
+        "text-to-speech (Piper, LibriTTS voices, CC BY 4.0). Redaction replaces the customer's "
         "account number, card, expiry, security code and phone number with a tone, and leaves "
         "the agent's channel untouched."
     )

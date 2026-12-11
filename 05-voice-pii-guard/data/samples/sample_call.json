@@ -8,20 +8,20 @@
   "items": [
    {
     "type": "pronunciation",
-    "start_time": "0.300",
-    "end_time": "0.887",
+    "start_time": "0.400",
+    "end_time": "0.747",
     "channel_label": "ch_0",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "thanks"
+      "content": "Thanks"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "0.967",
-    "end_time": "1.356",
+    "start_time": "0.747",
+    "end_time": "0.946",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -32,8 +32,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "1.436",
-    "end_time": "1.874",
+    "start_time": "0.946",
+    "end_time": "1.343",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -44,25 +44,25 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "1.954",
-    "end_time": "2.575",
+    "start_time": "1.343",
+    "end_time": "1.840",
     "channel_label": "ch_0",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "northwind"
+      "content": "Northwind"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "2.655",
-    "end_time": "3.133",
+    "start_time": "1.840",
+    "end_time": "2.137",
     "channel_label": "ch_0",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "fiber"
+      "content": "Fiber"
      }
     ]
    },
@@ -72,26 +72,26 @@
     "alternatives": [
      {
       "confidence": "0.0",
-      "content": ","
+      "content": "."
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "3.213",
-    "end_time": "3.582",
+    "start_time": "2.137",
+    "end_time": "2.336",
     "channel_label": "ch_0",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "how"
+      "content": "How"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "3.662",
-    "end_time": "4.047",
+    "start_time": "2.336",
+    "end_time": "2.535",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -102,8 +102,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "4.127",
-    "end_time": "4.429",
+    "start_time": "2.535",
+    "end_time": "2.634",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -114,8 +114,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "4.509",
-    "end_time": "4.990",
+    "start_time": "2.634",
+    "end_time": "2.882",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -126,44 +126,88 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "5.570",
-    "end_time": "6.045",
-    "channel_label": "ch_1",
+    "start_time": "2.882",
+    "end_time": "3.081",
+    "channel_label": "ch_0",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "hi"
+      "content": "you"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "6.125",
-    "end_time": "6.530",
-    "channel_label": "ch_1",
+    "start_time": "3.081",
+    "end_time": "3.378",
+    "channel_label": "ch_0",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "I"
+      "content": "today"
+     }
+    ]
+   },
+   {
+    "type": "punctuation",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": "?"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "6.610",
-    "end_time": "7.092",
+    "start_time": "3.829",
+    "end_time": "3.973",
     "channel_label": "ch_1",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "want"
+      "content": "Hi"
+     }
+    ]
+   },
+   {
+    "type": "punctuation",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": ","
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "7.172",
-    "end_time": "7.563",
+    "start_time": "3.973",
+    "end_time": "4.118",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "I'd"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "4.118",
+    "end_time": "4.359",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "like"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "4.359",
+    "end_time": "4.504",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -174,8 +218,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "7.643",
-    "end_time": "8.013",
+    "start_time": "4.504",
+    "end_time": "4.697",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -186,8 +230,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "8.093",
-    "end_time": "8.583",
+    "start_time": "4.697",
+    "end_time": "4.842",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -198,8 +242,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "8.663",
-    "end_time": "9.049",
+    "start_time": "4.842",
+    "end_time": "5.083",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -214,26 +258,26 @@
     "alternatives": [
      {
       "confidence": "0.0",
-      "content": ","
+      "content": "."
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "9.129",
-    "end_time": "9.619",
+    "start_time": "5.083",
+    "end_time": "5.228",
     "channel_label": "ch_1",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "my"
+      "content": "My"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "9.699",
-    "end_time": "10.276",
+    "start_time": "5.228",
+    "end_time": "5.614",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -244,8 +288,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "10.356",
-    "end_time": "11.011",
+    "start_time": "5.614",
+    "end_time": "5.952",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -256,8 +300,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "11.091",
-    "end_time": "11.458",
+    "start_time": "5.952",
+    "end_time": "6.097",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -268,8 +312,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "11.538",
-    "end_time": "11.976",
+    "start_time": "6.217",
+    "end_time": "6.495",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -280,8 +324,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "12.056",
-    "end_time": "12.436",
+    "start_time": "6.495",
+    "end_time": "6.704",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -292,8 +336,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "12.516",
-    "end_time": "12.896",
+    "start_time": "6.704",
+    "end_time": "6.913",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -304,8 +348,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "12.976",
-    "end_time": "13.357",
+    "start_time": "6.913",
+    "end_time": "7.122",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -315,9 +359,19 @@
     ]
    },
    {
+    "type": "punctuation",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": ","
+     }
+    ]
+   },
+   {
     "type": "pronunciation",
-    "start_time": "13.437",
-    "end_time": "13.794",
+    "start_time": "7.122",
+    "end_time": "7.400",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -328,8 +382,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "13.874",
-    "end_time": "14.290",
+    "start_time": "7.400",
+    "end_time": "7.817",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -340,8 +394,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "14.370",
-    "end_time": "14.844",
+    "start_time": "7.817",
+    "end_time": "8.165",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -352,8 +406,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "14.924",
-    "end_time": "15.426",
+    "start_time": "8.165",
+    "end_time": "8.513",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -363,14 +417,24 @@
     ]
    },
    {
+    "type": "punctuation",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": "."
+     }
+    ]
+   },
+   {
     "type": "pronunciation",
-    "start_time": "16.006",
-    "end_time": "16.416",
+    "start_time": "8.963",
+    "end_time": "9.184",
     "channel_label": "ch_0",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "sure"
+      "content": "Sure"
      }
     ]
    },
@@ -386,32 +450,90 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "16.496",
-    "end_time": "16.864",
+    "start_time": "9.184",
+    "end_time": "9.273",
     "channel_label": "ch_0",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "and"
+      "content": "I"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "16.944",
-    "end_time": "17.313",
+    "start_time": "9.273",
+    "end_time": "9.450",
     "channel_label": "ch_0",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "how"
+      "content": "can"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "17.393",
-    "end_time": "17.745",
+    "start_time": "9.450",
+    "end_time": "9.671",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "help"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "9.671",
+    "end_time": "9.892",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "with"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "9.892",
+    "end_time": "10.113",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "that"
+     }
+    ]
+   },
+   {
+    "type": "punctuation",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": "."
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "10.113",
+    "end_time": "10.290",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "How"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "10.290",
+    "end_time": "10.555",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -422,8 +544,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "17.825",
-    "end_time": "18.152",
+    "start_time": "10.555",
+    "end_time": "10.732",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -434,8 +556,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "18.232",
-    "end_time": "18.611",
+    "start_time": "10.732",
+    "end_time": "10.953",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -446,8 +568,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "18.691",
-    "end_time": "18.979",
+    "start_time": "10.953",
+    "end_time": "11.085",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -458,8 +580,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "19.059",
-    "end_time": "19.372",
+    "start_time": "11.085",
+    "end_time": "11.262",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -469,21 +591,31 @@
     ]
    },
    {
-    "type": "pronunciation",
-    "start_time": "19.952",
-    "end_time": "20.350",
-    "channel_label": "ch_1",
+    "type": "punctuation",
+    "channel_label": "ch_0",
     "alternatives": [
      {
-      "confidence": "1.0",
-      "content": "on"
+      "confidence": "0.0",
+      "content": "?"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "20.430",
-    "end_time": "20.920",
+    "start_time": "11.712",
+    "end_time": "11.903",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "On"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "11.903",
+    "end_time": "12.094",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -494,8 +626,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "21.000",
-    "end_time": "21.573",
+    "start_time": "12.094",
+    "end_time": "12.413",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -510,14 +642,26 @@
     "alternatives": [
      {
       "confidence": "0.0",
-      "content": ","
+      "content": "."
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "21.653",
-    "end_time": "22.127",
+    "start_time": "12.413",
+    "end_time": "12.667",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "It's"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "12.787",
+    "end_time": "12.938",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -528,8 +672,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "22.207",
-    "end_time": "22.645",
+    "start_time": "12.938",
+    "end_time": "13.058",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -540,8 +684,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "22.725",
-    "end_time": "23.163",
+    "start_time": "13.058",
+    "end_time": "13.178",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -552,66 +696,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "23.243",
-    "end_time": "23.681",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "one"
-     }
-    ]
-   },
-   {
-    "type": "punctuation",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "0.0",
-      "content": ","
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "23.761",
-    "end_time": "24.199",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "one"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "24.279",
-    "end_time": "24.717",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "one"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "24.797",
-    "end_time": "25.235",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "one"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "25.315",
-    "end_time": "25.753",
+    "start_time": "13.178",
+    "end_time": "13.299",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -632,8 +718,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "25.833",
-    "end_time": "26.271",
+    "start_time": "13.299",
+    "end_time": "13.419",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -644,8 +730,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "26.351",
-    "end_time": "26.789",
+    "start_time": "13.419",
+    "end_time": "13.539",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -656,8 +742,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "26.869",
-    "end_time": "27.307",
+    "start_time": "13.539",
+    "end_time": "13.660",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -668,8 +754,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "27.387",
-    "end_time": "27.825",
+    "start_time": "13.660",
+    "end_time": "13.780",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -690,8 +776,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "27.905",
-    "end_time": "28.343",
+    "start_time": "13.780",
+    "end_time": "13.900",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -702,8 +788,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "28.423",
-    "end_time": "28.861",
+    "start_time": "13.900",
+    "end_time": "14.020",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -714,8 +800,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "28.941",
-    "end_time": "29.379",
+    "start_time": "14.020",
+    "end_time": "14.141",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -726,8 +812,30 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "29.459",
-    "end_time": "29.897",
+    "start_time": "14.141",
+    "end_time": "14.261",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "one"
+     }
+    ]
+   },
+   {
+    "type": "punctuation",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": ","
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "14.261",
+    "end_time": "14.381",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -738,20 +846,66 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "30.477",
-    "end_time": "30.762",
+    "start_time": "14.381",
+    "end_time": "14.502",
     "channel_label": "ch_1",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "it"
+      "content": "one"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "30.842",
-    "end_time": "31.609",
+    "start_time": "14.502",
+    "end_time": "14.622",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "one"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "14.622",
+    "end_time": "14.742",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "one"
+     }
+    ]
+   },
+   {
+    "type": "punctuation",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": "."
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "15.192",
+    "end_time": "15.402",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "It"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "15.402",
+    "end_time": "15.963",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -762,8 +916,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "31.689",
-    "end_time": "32.070",
+    "start_time": "16.083",
+    "end_time": "16.212",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -774,8 +928,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "32.150",
-    "end_time": "32.565",
+    "start_time": "16.212",
+    "end_time": "16.469",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -785,9 +939,19 @@
     ]
    },
    {
+    "type": "punctuation",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": ","
+     }
+    ]
+   },
+   {
     "type": "pronunciation",
-    "start_time": "32.645",
-    "end_time": "33.249",
+    "start_time": "16.469",
+    "end_time": "16.770",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -798,8 +962,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "33.329",
-    "end_time": "33.671",
+    "start_time": "16.770",
+    "end_time": "17.027",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -809,9 +973,19 @@
     ]
    },
    {
+    "type": "punctuation",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": ","
+     }
+    ]
+   },
+   {
     "type": "pronunciation",
-    "start_time": "33.751",
-    "end_time": "34.163",
+    "start_time": "17.147",
+    "end_time": "17.330",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -822,8 +996,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "34.243",
-    "end_time": "34.657",
+    "start_time": "17.330",
+    "end_time": "17.512",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -834,8 +1008,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "34.737",
-    "end_time": "35.618",
+    "start_time": "17.512",
+    "end_time": "17.922",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -846,8 +1020,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "35.698",
-    "end_time": "36.119",
+    "start_time": "17.922",
+    "end_time": "18.151",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -858,8 +1032,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "36.199",
-    "end_time": "36.566",
+    "start_time": "18.151",
+    "end_time": "18.287",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -870,8 +1044,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "36.646",
-    "end_time": "37.120",
+    "start_time": "18.407",
+    "end_time": "18.702",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -882,8 +1056,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "37.200",
-    "end_time": "37.702",
+    "start_time": "18.702",
+    "end_time": "18.996",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -894,8 +1068,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "37.782",
-    "end_time": "38.259",
+    "start_time": "18.996",
+    "end_time": "19.231",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -905,21 +1079,31 @@
     ]
    },
    {
-    "type": "pronunciation",
-    "start_time": "38.839",
-    "end_time": "39.318",
-    "channel_label": "ch_0",
+    "type": "punctuation",
+    "channel_label": "ch_1",
     "alternatives": [
      {
-      "confidence": "1.0",
-      "content": "thank"
+      "confidence": "0.0",
+      "content": "."
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "39.398",
-    "end_time": "39.725",
+    "start_time": "19.681",
+    "end_time": "19.944",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "Thank"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "19.944",
+    "end_time": "20.120",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -934,14 +1118,14 @@
     "alternatives": [
      {
       "confidence": "0.0",
-      "content": ","
+      "content": "."
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "39.805",
-    "end_time": "40.187",
+    "start_time": "20.120",
+    "end_time": "20.252",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -952,32 +1136,20 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "40.267",
-    "end_time": "40.759",
+    "start_time": "20.252",
+    "end_time": "20.515",
     "channel_label": "ch_0",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "moving"
+      "content": "going"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "40.839",
-    "end_time": "41.166",
-    "channel_label": "ch_0",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "you"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "41.246",
-    "end_time": "41.534",
+    "start_time": "20.515",
+    "end_time": "20.646",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -988,8 +1160,44 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "41.614",
-    "end_time": "41.945",
+    "start_time": "20.646",
+    "end_time": "20.866",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "move"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "20.866",
+    "end_time": "21.041",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "you"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "21.041",
+    "end_time": "21.173",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "to"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "21.173",
+    "end_time": "21.348",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -1000,8 +1208,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "42.025",
-    "end_time": "42.663",
+    "start_time": "21.348",
+    "end_time": "21.655",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -1012,8 +1220,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "42.743",
-    "end_time": "43.198",
+    "start_time": "21.655",
+    "end_time": "22.006",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -1024,8 +1232,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "43.278",
-    "end_time": "43.715",
+    "start_time": "22.006",
+    "end_time": "22.225",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -1036,8 +1244,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "43.795",
-    "end_time": "44.206",
+    "start_time": "22.225",
+    "end_time": "22.401",
     "channel_label": "ch_0",
     "alternatives": [
      {
@@ -1047,14 +1255,154 @@
     ]
    },
    {
+    "type": "punctuation",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": "."
+     }
+    ]
+   },
+   {
     "type": "pronunciation",
-    "start_time": "44.786",
-    "end_time": "45.172",
+    "start_time": "22.851",
+    "end_time": "23.124",
     "channel_label": "ch_1",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "great"
+      "content": "Great"
+     }
+    ]
+   },
+   {
+    "type": "punctuation",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": "."
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "23.124",
+    "end_time": "23.305",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "And"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "23.305",
+    "end_time": "23.487",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "you"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "23.487",
+    "end_time": "23.669",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "can"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "23.669",
+    "end_time": "23.897",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "text"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "23.897",
+    "end_time": "24.078",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "the"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "24.078",
+    "end_time": "24.442",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "receipt"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "24.442",
+    "end_time": "24.579",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "to"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "24.699",
+    "end_time": "24.921",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "two"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "24.921",
+    "end_time": "25.088",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "oh"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "25.088",
+    "end_time": "25.311",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "two"
      }
     ]
    },
@@ -1070,104 +1418,54 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "45.252",
-    "end_time": "45.664",
+    "start_time": "25.311",
+    "end_time": "25.589",
     "channel_label": "ch_1",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "and"
+      "content": "five"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "45.744",
-    "end_time": "46.154",
+    "start_time": "25.589",
+    "end_time": "25.867",
     "channel_label": "ch_1",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "you"
+      "content": "five"
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "46.234",
-    "end_time": "46.659",
+    "start_time": "25.867",
+    "end_time": "26.146",
     "channel_label": "ch_1",
     "alternatives": [
      {
       "confidence": "1.0",
-      "content": "can"
+      "content": "five"
+     }
+    ]
+   },
+   {
+    "type": "punctuation",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": ","
      }
     ]
    },
    {
     "type": "pronunciation",
-    "start_time": "46.739",
-    "end_time": "47.208",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "text"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "47.288",
-    "end_time": "47.702",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "the"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "47.782",
-    "end_time": "48.280",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "receipt"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "48.360",
-    "end_time": "48.750",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "to"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "48.830",
-    "end_time": "49.188",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "two"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "49.268",
-    "end_time": "49.648",
+    "start_time": "26.146",
+    "end_time": "26.313",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -1178,68 +1476,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "49.728",
-    "end_time": "50.085",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "two"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "50.165",
-    "end_time": "50.667",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "five"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "50.747",
-    "end_time": "51.249",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "five"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "51.329",
-    "end_time": "51.831",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "five"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "51.911",
-    "end_time": "52.291",
-    "channel_label": "ch_1",
-    "alternatives": [
-     {
-      "confidence": "1.0",
-      "content": "oh"
-     }
-    ]
-   },
-   {
-    "type": "pronunciation",
-    "start_time": "52.371",
-    "end_time": "52.809",
+    "start_time": "26.313",
+    "end_time": "26.535",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -1250,8 +1488,8 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "52.889",
-    "end_time": "53.363",
+    "start_time": "26.535",
+    "end_time": "26.814",
     "channel_label": "ch_1",
     "alternatives": [
      {
@@ -1262,13 +1500,103 @@
    },
    {
     "type": "pronunciation",
-    "start_time": "53.443",
-    "end_time": "53.988",
+    "start_time": "26.814",
+    "end_time": "27.148",
     "channel_label": "ch_1",
     "alternatives": [
      {
       "confidence": "1.0",
       "content": "seven"
+     }
+    ]
+   },
+   {
+    "type": "punctuation",
+    "channel_label": "ch_1",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": "."
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "27.598",
+    "end_time": "27.869",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "Will"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "27.869",
+    "end_time": "28.032",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "do"
+     }
+    ]
+   },
+   {
+    "type": "punctuation",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": "."
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "28.032",
+    "end_time": "28.411",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "Thanks"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "28.411",
+    "end_time": "28.628",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "for"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "28.628",
+    "end_time": "29.062",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "1.0",
+      "content": "calling"
+     }
+    ]
+   },
+   {
+    "type": "punctuation",
+    "channel_label": "ch_0",
+    "alternatives": [
+     {
+      "confidence": "0.0",
+      "content": "!"
      }
     ]
    }
