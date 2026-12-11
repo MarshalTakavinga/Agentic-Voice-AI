@@ -10,9 +10,34 @@ Project 05 of the [**Agentic Voice AI**](../README.md) portfolio. Runs on a lapt
 
 ---
 
-## The problem
+## Problem statement
 
-Contact centers record calls, transcribe them, log them, and now send them to LLMs. Each copy can hold a card number, an SSN or an account PIN, and PCI DSS and privacy rules apply to all of them. Most PII tools look for numbers written as digits, but callers don't write. They say "four one one one", "my social is two one nine, oh nine, ..." and "it expires oh three twenty eight", and speech recognition passes that through as words. Run Microsoft Presidio's defaults over the test set here and it finds 47% of the sensitive spans. Run a digits-only version of this engine and it finds 60%.
+Contact centers hear the most sensitive things customers ever say out loud: card numbers and security codes, Social Security numbers, account numbers and PINs, birth dates, home addresses. They also keep more copies of their conversations than ever. One phone call becomes:
+
+* a **recording**, kept for quality assurance and disputes;
+* a **transcript** from speech recognition, indexed for search and analytics;
+* **live text** streamed to a real-time agent-assist copilot;
+* **prompts** sent to an LLM to summarize the call or draft the next reply;
+* **logs** written by every service the call passes through;
+* **exports** to a data lake, a QA vendor, or a dataset used to train or evaluate AI models.
+
+Every copy carries whatever the customer said. If they read out a card number, it now exists in six systems, each with its own access list, retention policy and breach surface.
+
+The tools meant to catch this usually look for numbers written as digits ("4111 1111 1111 1111"). But on a phone call nobody writes; they speak. Speech recognition passes spoken numbers through as words ("four one one one, one one one one...", "oh three twenty eight", "double five"), and a digits-only detector sees nothing. On this project's held-out test set, a digits-only version of the engine finds 60% of the sensitive items and Microsoft Presidio's defaults find 47%. The rest is still readable in every copy.
+
+**The problem, in one sentence:** sensitive data spoken on calls spreads to every system that stores, searches or feeds the conversation to AI, and the common detectors miss it because they were built for written text, not speech.
+
+## Why it's needed
+
+**Compliance requires it.** [PCI DSS Requirement 3.3.1](https://www.pcisecuritystandards.org/faqs/1210/) prohibits storing card security codes after authorization, even encrypted. A CVV in a recording, a transcript, a CRM note or a log file is a storage violation, and every system holding card data is pulled into PCI audit scope. Health, financial and state privacy rules add their own obligations for the other identifiers callers say aloud.
+
+**Prevention alone leaves gaps.** Platform features like secure payment flows and secure pause (see [Genesys Cloud](#using-it-with-genesys-cloud)) are the right first line, but they depend on agents pressing a button at the right moment, and they don't reach data after it leaves the platform. Something has to catch what slips through.
+
+**AI multiplies the exposure.** Copilots, summarizers and LLM prompts are new places for raw transcripts to go, often to outside model providers, and a model given unredacted text can repeat it back. Redacting before the prompt is far cheaper than trying to control what a model does with sensitive data afterwards.
+
+**Over-redaction has a cost too.** A tool that blanks every number destroys what makes transcripts valuable: QA teams need ticket numbers, analysts need plan prices, agents need a card's last four to confirm which card is on file. Teams switch off tools that over-redact. The need is precise redaction: remove what's sensitive, keep what's useful, and prove how well it works.
+
+**Who needs it:** compliance and security teams shrinking PCI scope; contact-center platform teams building copilots and analytics; QA and analytics teams that want transcripts they can safely share; and AI teams who need clean data to evaluate and improve voice agents.
 
 ## What it does (Milestone 1)
 
