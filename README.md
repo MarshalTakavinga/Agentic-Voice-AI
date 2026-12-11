@@ -10,6 +10,7 @@ A portfolio of ten projects applying agentic AI to VoIP, IVR and contact-center 
 [![sip-call-doctor](https://github.com/MarshalTakavinga/Agentic-Voice-AI/actions/workflows/sip-call-doctor.yml/badge.svg)](https://github.com/MarshalTakavinga/Agentic-Voice-AI/actions/workflows/sip-call-doctor.yml)
 [![voice-agent-evals](https://github.com/MarshalTakavinga/Agentic-Voice-AI/actions/workflows/voice-agent-evals.yml/badge.svg)](https://github.com/MarshalTakavinga/Agentic-Voice-AI/actions/workflows/voice-agent-evals.yml)
 [![contact-center-copilot](https://github.com/MarshalTakavinga/Agentic-Voice-AI/actions/workflows/contact-center-copilot.yml/badge.svg)](https://github.com/MarshalTakavinga/Agentic-Voice-AI/actions/workflows/contact-center-copilot.yml)
+[![voice-pii-guard](https://github.com/MarshalTakavinga/Agentic-Voice-AI/actions/workflows/voice-pii-guard.yml/badge.svg)](https://github.com/MarshalTakavinga/Agentic-Voice-AI/actions/workflows/voice-pii-guard.yml)
 [![demo](https://github.com/MarshalTakavinga/Agentic-Voice-AI/actions/workflows/demo.yml/badge.svg)](https://github.com/MarshalTakavinga/Agentic-Voice-AI/actions/workflows/demo.yml)
 
 ---
@@ -22,7 +23,7 @@ A portfolio of ten projects applying agentic AI to VoIP, IVR and contact-center 
 | 2 | **SIP Call Doctor** | Diagnoses one-way audio, NAT, codec, auth and quality faults from packet captures, with evidence-cited AI explanations | Flagship | ✅ Milestone 1 built | [`02-sip-call-doctor/`](02-sip-call-doctor) |
 | 3 | **Voice Agent Evals** | Black-box gate for voice agents: scripted calls, ASR-noise variants, an independent policy oracle, latency and correctness-checked load; found and fixed three speech gaps in 01 | Advanced | ✅ Milestone 1 built | [`03-voice-agent-evals/`](03-voice-agent-evals) |
 | 4 | **Contact Center Copilot** | Real-time agent assist: answers quoted from the articles each agent may read, actions the agent approves, schema-validated after-call summaries; stays quiet when unsure | Flagship | ✅ Milestone 1 built | [`04-contact-center-copilot/`](04-contact-center-copilot) |
-| 5 | Voice PII Guard | Redacts PII across call audio, transcripts, logs and LLM tool payloads | Advanced | Planned | [`05-voice-pii-guard/`](05-voice-pii-guard) |
+| 5 | **Voice PII Guard** | Redacts card numbers, SSNs, account numbers and contact details that callers read aloud, across transcripts, call audio, logs and LLM payloads; measured against Microsoft Presidio | Advanced | ✅ Milestone 1 built | [`05-voice-pii-guard/`](05-voice-pii-guard) |
 | 6 | Contact Center Tool Gateway | MCP server exposing CRM/ACD actions with scopes, consent and audit | Intermediate | Planned | [`06-cc-tool-gateway/`](06-cc-tool-gateway) |
 | 7 | Voice Agent Orchestrator | Supervisor + specialist agents with least-privilege tools per specialist | Advanced | Planned | [`07-voice-agent-orchestrator/`](07-voice-agent-orchestrator) |
 | 8 | IVR Modernizer | Converts legacy DTMF/VoiceXML trees into conversational flows with provable path coverage | Intermediate | Planned | [`08-ivr-modernizer/`](08-ivr-modernizer) |
@@ -35,7 +36,7 @@ A portfolio of ten projects applying agentic AI to VoIP, IVR and contact-center 
 
 ### ▶️ [agentic-voice-ai.streamlit.app](https://agentic-voice-ai.streamlit.app)
 
-**Call the IVR with your voice**: speak, hear it answer, use the keypad, and watch its state and tool audit trail update every turn. Or **diagnose SIP captures** and see packet-cited findings with ladder diagrams. Or **run the eval suite** against the IVR and watch the gates, and see what speech recognition does to a sentence you type. Or **work a support call with the copilot** as a tier 1 agent, a billing specialist or a supervisor, and see cited suggestions, approvals and the after-call summary. Free hosting may take about 30 seconds to wake up on the first visit.
+**Call the IVR with your voice**: speak, hear it answer, use the keypad, and watch its state and tool audit trail update every turn. Or **diagnose SIP captures** and see packet-cited findings with ladder diagrams. Or **run the eval suite** against the IVR and watch the gates, and see what speech recognition does to a sentence you type. Or **work a support call with the copilot** as a tier 1 agent, a billing specialist or a supervisor, and see cited suggestions, approvals and the after-call summary. Or **redact a call**: type how a caller reads out a card number, or play a sample call before and after its card, account and phone numbers are toned out. Free hosting may take about 30 seconds to wake up on the first visit.
 
 Run it locally:
 
@@ -99,6 +100,13 @@ cd 04-contact-center-copilot
 pip install -r requirements.lock && pip install -e ".[dev]"
 make simulate     # cited suggestions, an approved action, the after-call summary
 make evals        # retrieval, permission-leak probes, 14 held-out calls, gates
+cd ..
+
+# 05: redact a call's transcript and audio, including numbers read aloud
+cd 05-voice-pii-guard
+pip install -r requirements.lock && pip install -e ".[dev]"
+make demo-call    # sample call: redacted transcript + toned-out WAV
+piiguard redact "my card is four one one one one one one one one one one one one one one one"
 ```
 
 Use a separate virtual environment per project; each pins its own dependencies.
@@ -108,7 +116,7 @@ Use a separate virtual environment per project; each pins its own dependencies.
 ```text
 01-…/ to 10-…/        one project per folder: own README, pyproject, tests, Dockerfile
 .github/workflows/    one CI workflow per built project, triggered only by changes to its folder
-demo/                 Streamlit app running projects 01 to 04 in the browser
+demo/                 Streamlit app running projects 01 to 05 in the browser
 docs/                 portfolio strategy, roadmap and reference material
 ```
 

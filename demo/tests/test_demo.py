@@ -256,7 +256,7 @@ def test_home_lists_all_ten_projects():
     at = AppTest.from_file(APP, default_timeout=60).run()
     assert not at.exception
     text = " ".join(m.value for m in at.markdown) + " ".join(c.value for c in at.caption)
-    assert "10 · Smart Call Router" in text and text.count("Planned") == 6
+    assert "10 · Smart Call Router" in text and text.count("Planned") == 5
     assert any(link.label == "03 · Voice Agent Evals" for link in at.get("page_link"))
 
 
@@ -325,3 +325,30 @@ def test_copilot_search_differs_by_team():
     tables = [d.value for d in at.dataframe]
     tier1, billing = set(tables[0]["article"]), set(tables[1]["article"])
     assert "Late fee waiver policy" in billing and "Late fee waiver policy" not in tier1
+
+
+# ------------------------------------------------------------------ Voice PII Guard
+def test_pii_guard_text_examples_and_policies():
+    at = _page("pii_guard")
+    assert not at.exception, at.exception
+    assert "[CREDIT_CARD]" in at.code[0].value and "four one one one" not in at.code[0].value
+    at.selectbox[0].select("Things it keeps").run()
+    assert "$89.99" in at.code[0].value and "1111" in at.code[0].value
+    at.radio(key="pg_policy").set_value("strict").run()
+    assert "[ZIP]" in at.code[0].value
+
+
+def test_pii_guard_custom_text_and_digits_only_comparison():
+    at = _page("pii_guard")
+    at.text_area[0].input("my pin is oh four two one").run()
+    assert at.code[0].value == "my pin is [PIN]"
+    assert at.code[1].value == "my pin is oh four two one"  # digits-only misses it
+
+
+def test_pii_guard_sample_call_audio():
+    at = _page("pii_guard")
+    metrics = {m.label: m.value for m in at.metric}
+    assert metrics["Audio ranges"] == "5"
+    assert any("[CREDIT_CARD]" in c.value for c in at.code)
+    at.radio(key="pg_mode").set_value("silence").run()
+    assert not at.exception, at.exception

@@ -42,6 +42,17 @@ with st.container(border=True):
     )
     st.page_link("views/copilot.py", label="Open the Copilot demo", icon="➡️")
 
+with st.container(border=True):
+    st.subheader("🛡️ Voice PII Guard")
+    st.markdown(
+        'Type how a caller says a card number ("four one one one…") and watch it disappear, '
+        "or play a sample call before and after: the customer's card, account number and phone "
+        "are replaced by a tone while the agent's side is untouched.\n\n"
+        "**Watch for:** what it deliberately keeps (prices, ticket numbers, a card's last 4) and "
+        "how much a digits-only tool would have missed."
+    )
+    st.page_link("views/pii_guard.py", label="Open the PII Guard demo", icon="➡️")
+
 st.divider()
 st.markdown("##### The portfolio")
 st.markdown(
@@ -77,7 +88,13 @@ PROJECTS = [
         "✅ Milestone 1",
         "views/copilot.py",
     ),
-    ("05", "Voice PII Guard", "Redacts PII across audio, transcripts, logs and LLM tool payloads", "Planned", None),
+    (
+        "05",
+        "Voice PII Guard",
+        "Redacts PII callers read aloud, across transcripts, call audio, logs and LLM payloads",
+        "✅ Milestone 1",
+        "views/pii_guard.py",
+    ),
     (
         "06",
         "Contact Center Tool Gateway",

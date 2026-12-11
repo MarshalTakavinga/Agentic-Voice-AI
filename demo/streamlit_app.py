@@ -18,6 +18,7 @@ for project in (
     "02-sip-call-doctor",
     "03-voice-agent-evals",
     "04-contact-center-copilot",
+    "05-voice-pii-guard",
 ):
     path = str(ROOT / project)
     if path not in sys.path:
@@ -33,6 +34,7 @@ PROJECT_PACKAGES = {
     "sipdoc": ROOT / "02-sip-call-doctor" / "sipdoc",
     "vae": ROOT / "03-voice-agent-evals" / "vae",
     "copilot": ROOT / "04-contact-center-copilot" / "copilot",
+    "piiguard": ROOT / "05-voice-pii-guard" / "piiguard",
 }
 
 
@@ -52,7 +54,9 @@ if _loaded_code()["fingerprint"] != _current:
     from prometheus_client import REGISTRY
 
     for collector in list(REGISTRY._collector_to_names):  # metrics re-register on import
-        if any(n.startswith(("ivr_", "sipdoc_", "copilot_")) for n in REGISTRY._collector_to_names[collector]):
+        if any(
+            n.startswith(("ivr_", "sipdoc_", "copilot_", "piiguard_")) for n in REGISTRY._collector_to_names[collector]
+        ):
             REGISTRY.unregister(collector)
     for name in [m for m in sys.modules if m.split(".")[0] in PROJECT_PACKAGES]:
         del sys.modules[name]
@@ -71,6 +75,7 @@ nav = st.navigation(
         st.Page(HERE / "views" / "sip_doctor.py", title="SIP Call Doctor", icon="🩺"),
         st.Page(HERE / "views" / "evals.py", title="Voice Agent Evals", icon="🧪"),
         st.Page(HERE / "views" / "copilot.py", title="Contact Center Copilot", icon="🧑‍💼"),
+        st.Page(HERE / "views" / "pii_guard.py", title="Voice PII Guard", icon="🛡️"),
     ]
 )
 nav.run()

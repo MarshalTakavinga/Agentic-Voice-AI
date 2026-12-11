@@ -5,4 +5,4 @@ target-version = "py312"
 select = ["E", "F", "I", "B", "UP", "SIM"]
 
 [lint.isort]
-known-first-party = ["app", "copilot", "sipdoc", "vae", "voice"]
+known-first-party = ["app", "copilot", "piiguard", "sipdoc", "vae", "voice"]
