@@ -1,47 +1,177 @@
 # voice-pii-guard
 
-**AI Compliance & PII Redaction Platform** · Tier: Advanced
+**PII redaction built for what callers actually say: card numbers, SSNs, account numbers and contact details removed from transcripts, call audio, logs and LLM prompts, whether they were typed, written as digits, or read aloud as "four one one one, double five, oh three".**
 
-> **Status: planned.** This folder holds the specification and a starter skeleton. Nothing here is implemented yet; see [01](../01-agentic-voice-ivr) and [02](../02-sip-call-doctor) for the standard each project will be built to.
+[![ci](https://github.com/MarshalTakavinga/Agentic-Voice-AI/actions/workflows/voice-pii-guard.yml/badge.svg)](https://github.com/MarshalTakavinga/Agentic-Voice-AI/actions/workflows/voice-pii-guard.yml)
+![python](https://img.shields.io/badge/python-3.12%20%7C%203.13-blue)
+![status](https://img.shields.io/badge/status-milestone%201-orange)
 
-## Problem
+Project 05 of the [**Agentic Voice AI**](../README.md) portfolio. Runs on a laptop; the core needs only numpy, pydantic and FastAPI.
 
-Recordings, transcripts, logs and LLM prompts leak card numbers, SSNs and health details; PCI DSS and privacy obligations make every leak expensive.
+---
 
-## Why existing approaches fall short
+## The problem
 
-Regex alone misses spoken forms ("four one one one…"); vendor redaction covers recordings but not app logs or tool payloads.
+Contact centers record calls, transcribe them, log them, and now send them to LLMs. Each copy can hold a card number, an SSN or an account PIN, and PCI DSS and privacy rules apply to all of them. Most PII tools look for numbers written as digits, but callers don't write. They say "four one one one", "my social is two one nine, oh nine, ..." and "it expires oh three twenty eight", and speech recognition passes that through as words. Run Microsoft Presidio's defaults over the test set here and it finds 47% of the sensitive spans. Run a digits-only version of this engine and it finds 60%.
 
-## Proposed solution
+## What it does (Milestone 1)
 
-Layered detection — regex, checksum validators (Luhn), spoken-number normalization, Presidio NER, optional LLM second pass — applied at every boundary: audio (by word timestamps), transcripts, logs, prompts and tool I/O.
+```mermaid
+flowchart LR
+    subgraph IN["Every boundary"]
+        T["Text"]
+        TR["Word-timed transcripts<br/>Amazon Transcribe · Whisper · generic"]
+        AU["Call audio (WAV)"]
+        LG["Logs · LLM prompts · tool payloads"]
+    end
+    T --> N
+    TR --> N
+    LG --> N
+    N["Number reassembly<br/>written · spoken · double/triple · 'oh' · pairs<br/>exact offsets in the original"] --> D["Detectors<br/>Luhn · SSA rules · ABA · NANP<br/>context cues · emails (spoken too)<br/>addresses · birth dates · names"]
+    D --> P{"Policy<br/>redact · mask last 4 · tokenize · keep"}
+    P --> OUT["Redacted text +<br/>entities without values"]
+    P --> R["Time ranges"] --> AU2["Audio: 1 kHz tone or silence<br/>on the customer channel only"]
+    AU --> AU2
+```
 
-## Architecture
+* **Number reassembly.** Spoken and written digits are rebuilt into numbers ("forty one eleven" becomes 4111; "double five" becomes 55; "oh" counts as zero only inside a number), keeping the exact characters that were spoken so the right words get removed. "Oh no" and "one of my accounts" are left alone.
+* **Validators and context decide the type.** A Luhn-valid 16-digit run is a card; a card that fails Luhn because ASR misheard a digit is still a card if the caller said "card". "4321" is a PIN after "my pin is", a price after "$" and a model number in "NW-4321". Nine digits are an SSN only if they follow SSA rules and the context fits. Toll-free numbers, ticket numbers, a card's last four and private router IPs are recognized and deliberately kept.
+* **Policies are data.** `pci` (the default) removes card data and other identifiers; `analytics` turns identifiers into stable keyed tokens, so the same account number gives the same token whether it was read aloud or typed and calls can still be joined; `strict` also removes ZIP codes and last-4s. Custom policies are validated JSON.
+* **Transcripts and audio.** Redacts Amazon Transcribe, Whisper and generic word-timed transcripts per speaker, so the agent's words never merge with the caller's number. It then replaces the matching audio with a 1 kHz tone or silence, with fades, on one channel of a dual-channel recording.
+* **The other boundaries.** A stdlib logging filter, a structlog processor, a payload redactor, an LLM-message redactor (OpenAI and Anthropic shapes) and a `@guard_tool` decorator that cleans tool output before it reaches a model's context.
+* **Results without values.** Every result lists entity type, offsets, length, detector and action, but never the original value, so results are safe to log and audit.
 
-Detection library → FastAPI service → middleware for FastAPI / structlog / LangChain callbacks → audio redactor (ffmpeg beep or silence by timestamp) → audit log of redaction decisions, never originals.
+## Example
 
-## Stack
+```text
+$ piiguard redact "it's my visa, four one one one, one one one one, one one one one, one one one one, expires oh three twenty eight, code four five six"
+it's my visa, [CREDIT_CARD], expires [CARD_EXPIRY], code [CVV]
 
-Microsoft Presidio, spaCy, ffmpeg, FastAPI. Compare against Amazon Comprehend PII and Transcribe PII redaction in the docs.
+$ make demo-call        # 55 s dual-channel sample call (synthesized speech, exact word times)
+thanks for calling northwind fiber, how can I help
+hi I want to pay my bill, my account number is [ACCOUNT_NUMBER]
+sure, and how would you like to pay
+on my visa, [CREDIT_CARD] it expires [CARD_EXPIRY] and the security code is [CVV]
+thank you, I'm moving you to our secure payment line now
+great, and you can text the receipt to [PHONE]
 
-## Milestone 1 scope
+5 audio ranges, 21.9s
+wrote redacted/sample_call.redacted.wav      # customer channel toned out, agent channel untouched
+```
 
-- Text and transcript redaction with spoken-number support
-- structlog middleware (generalizes the redactors in 01 and 02)
-- Labeled synthetic corpus with precision/recall per entity type
+## Results
 
-## Success criteria
+From [`evals/latest_report.md`](evals/latest_report.md), regenerated and gated in CI.
 
-- Recall and precision per entity type, recall prioritized for card numbers
-- Throughput benchmark
-- Adopted by 01, 02 and 04
+| Configuration | Held-out test (1,200 utterances, 1,010 spans) | Challenge set 2 (hand-written, 35 spans) | Speed |
+|---|---|---|---|
+| **voice-pii-guard** | **100% recall · 100% precision** | **88.6% recall · 100% precision** | ~12,000 utterances/s |
+| Same engine, written digits only | 60.1% recall | 48.6% recall | ~12,000/s |
+| Microsoft Presidio, default recognizers | 46.8% recall · 79.4% precision | 42.9% recall · 61.0% precision | ~220/s |
+| voice-pii-guard + spaCy names | 100% · 100% | 91.4% · 100% | ~280/s |
+
+Card numbers: 100% caught on every set, including a misheard (Luhn-failing) card read aloud.
+
+### How to read these numbers
+
+* **The 100% is on generated data I wrote.** The corpus generator, its templates and the rules share an author, so the test split measures "sentence shapes held out from tuning", not "real callers". Every third template is test-only, and the first run on that split scored 99.9% / 99.9% (one miss, one false positive), both fixed afterwards.
+* **The challenge sets are the more honest numbers.** Set 1 was written before the engine ever saw it. Its first run scored 90.9% recall with one wrong redaction ([`first_run.txt`](evals/challenge/first_run.txt)); its misses were then fixed, so it no longer counts as held out. **Set 2 was written after the rules were final and has never been used to change them: 88.6% recall, 100% precision.** Its four misses are listed as known gaps below and are deliberately left unfixed.
+* **The Presidio comparison is about speech, not quality in general.** Presidio is a strong general-purpose tool and was run as shipped, with the small spaCy model. Its gap here is spoken numbers and contact-center context (it labels account numbers and PINs as dates). The written-digits-only row shows how much of the difference comes from reassembling spoken numbers.
+* **spaCy names stay off by default.** On this data it adds 2.8 points of recall on challenge set 2, costs about 40× the throughput, and made one false positive on set 1. The rule-based detector catches introductions ("my name is…", "it's under my mom's name…"), which is how names usually come up on support calls.
+
+## Known gaps
+
+From challenge set 2's misses, plus scope:
+
+| Gap | Example | Plan |
+|---|---|---|
+| "slash" spoken in expiry dates | "valid through oh nine slash thirty" | Treat spoken "slash" as a date separator |
+| Dotted phone numbers | "646.555.0198" | A dot between digit groups of 3/3/4 is a separator |
+| One-time codes described as "texted" | "the code you just texted me is…" | Wider OTP cue list |
+| Possessive name intros | "the account's under jennifer o'brien" | Contraction-aware intro patterns |
+| Health and other free-text sensitive details | "I'm on dialysis" | Optional LLM second pass that can flag but never un-redact (Milestone 2) |
+| Large spoken numbers | "two hundred two" | Hundreds/thousands parsing; ambiguous, so context-gated |
+| Non-English speech | – | Spanish digit words first |
+| Audio needs a transcript with word times | – | Bring your ASR's JSON; the demo uses faster-whisper |
+
+## Quick start
+
+```bash
+cd 05-voice-pii-guard
+python -m venv .venv && source .venv/bin/activate
+make install
+make test                 # 88 tests
+make demo-call            # redact the sample call's transcript and audio
+piiguard redact "my pin is oh four two one"
+make run                  # API at http://localhost:8000/docs (key: change-me-local-only)
+make install-extras evals # add spaCy + Presidio, then run the gated comparison
+```
+
+## API
+
+| Method | Path | Purpose |
+|---|---|---|
+| `POST` | `/v1/redact/text` | `{text, policy}` → redacted text and entities |
+| `POST` | `/v1/redact/transcript` | Transcribe / Whisper / generic JSON → redacted words, text and audio ranges |
+| `POST` | `/v1/redact/audio` | Multipart WAV + transcript → redacted WAV (`mode`, `channel`) |
+| `GET` | `/v1/policies` | Built-in policies |
+| `GET` | `/health/live` · `/metrics` | Probe; counts per entity type, never values |
+
+All `/v1` routes need `X-API-Key`. Uploads are processed in memory and never stored. Full spec: [`docs/openapi.json`](docs/openapi.json).
+
+```python
+from piiguard import Guard
+from piiguard.middleware import RedactingFilter, redact_messages, guard_tool
+
+Guard().redact("call me at two oh two five five five oh one four seven").text
+logging.getLogger().addFilter(RedactingFilter())
+client.messages.create(messages=redact_messages(messages), ...)
+```
+
+## What is real and what is simulated
+
+| Part | Status |
+|---|---|
+| Detection engine, policies, transcripts, audio, middleware, API | **Built and tested** (88 tests, 96.7% coverage) |
+| Amazon Transcribe and Whisper transcript formats | **Tested on hand-built documents** in each documented shape; not yet on output from a live Transcribe job |
+| Audio redaction | **Tested** on a synthesized dual-channel call (espeak-ng, word by word, so the timestamps are exact) and on tones checked by FFT |
+| Presidio comparison | **Run** here and in CI with `en_core_web_sm`; a larger spaCy model would score Presidio's NER higher |
+| Real caller speech | **Not tested.** No real recordings are used anywhere in this repo |
+| Docker image | Built and smoke-tested in CI; the installed package was run outside the source tree here |
+
+## Design decisions
+
+| Decision | Why | Trade-off |
+|---|---|---|
+| Rebuild numbers from words before detecting | Callers speak numbers; detectors that only see digits miss most of them | Numbers like "two hundred two" aren't parsed yet |
+| Context words decide the type of short numbers | "4321" is a PIN, a price or a model number depending on the words before it | Needs a cue; an uncued 4-digit number is left alone |
+| Long uncued numbers become a generic NUMBER | A missed account number costs more than a redacted order quantity | Some harmless long numbers get redacted |
+| Recognize and keep last-4s, ZIPs, ticket and toll-free numbers | Over-redaction destroys the transcript's usefulness and erodes trust in the tool | Policy `strict` exists for when it shouldn't |
+| Redact per speaker | The agent saying "account" must not turn the caller's next digits into an account number | Numbers split across speakers aren't joined |
+| Results never contain values | Redaction output is itself logged and audited | Debugging needs the original input |
+| Held-out templates and a frozen second challenge set | Tuning on what you report is the easiest way to fool yourself | Fewer numbers to show off |
+
+More in [`docs/decisions.md`](docs/decisions.md). Security notes: [`SECURITY.md`](SECURITY.md).
+
+## Roadmap
+
+| Milestone | Scope | Status |
+|---|---|---|
+| **1. Speech-aware redaction everywhere** | Number reassembly, validators, context, policies, transcripts, audio, middleware, API, corpus and challenge evals, Presidio comparison | ✅ this release |
+| 2. Close the gaps and add a reviewer | Challenge-set-2 gaps, optional LLM second pass for health and free-text details (may flag, never un-redact), Spanish digits, streaming mode for live transcripts | Planned |
+| 3. Adoption across the portfolio | Replace the redactors in [01](../01-agentic-voice-ivr), [02](../02-sip-call-doctor) and [04](../04-contact-center-copilot) with this package; Amazon Transcribe PII redaction and Comprehend compared in the report | Planned |
 
 ## Layout
 
 ```text
-src/     implementation
-tests/   unit and integration tests
-data/    synthetic fixtures (never real customer data)
-evals/   scenario or labeled evaluation sets
-docs/    design notes, ADRs
+piiguard/              numbers.py (reassembly) · detect.py · guard.py · policy.py
+                       transcripts.py · audio.py · middleware.py · api.py · evals.py · report.py
+data/samples/          synthesized dual-channel call (WAV + Transcribe JSON)
+evals/corpus/          generated dev/test splits (scripts/generate_corpus.py)
+evals/challenge/       hand-written challenge sets and the first-run record
+docs/                  decisions, OpenAPI
 ```
+
+## License
+
+MIT. Synthetic data only.
