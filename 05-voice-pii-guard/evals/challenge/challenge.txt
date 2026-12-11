@@ -1,0 +1,64 @@
+# Hand-written challenge set. Written BEFORE the engine was run on it; its first-run results are
+# reported as measured (see docs/decisions.md). Not used for tuning.
+# Markup: [[TYPE:text]] marks a sensitive span; {{TYPE:text}} marks a hard negative (must stay).
+# One utterance per line; lines starting with # are comments.
+yeah so the card is uh [[CREDIT_CARD:four zero one two, eight eight eight eight, eight eight eight eight, one eight eight one]] and that's a visa
+it's [[CREDIT_CARD:five five five five five five five five five five five five four four four four]]
+ok its [[CREDIT_CARD:three seven eight two eight two two four six three one zero zero oh five]] amex
+hold on let me get my wallet ok [[CREDIT_CARD:6011 1111 1111 1117]]
+sorry I said that wrong, [[CREDIT_CARD:4111 1111 1111 1112]] no wait it's [[CREDIT_CARD:4111 1111 1111 1111]] on the card
+expiration [[CARD_EXPIRY:twelve twenty eight]] and the three digits on the back are [[CVV:seven one seven]]
+exp is [[CARD_EXPIRY:0729]]
+it's good thru [[CARD_EXPIRY:11/2030]]
+security code [[CVV:oh four two]]
+the code on the back [[CVV:nine nine one]]
+my social is [[US_SSN:five two one, four four, seven seven seven seven]]
+social security [[US_SSN:078 05 1121]]
+you need the last four of my social? [[US_SSN:six six one two]]
+ssn [[US_SSN:3 4 5 6 7 8 9 0 1]]
+my phone is [[PHONE:(312) 555-0142]]
+call me on [[PHONE:three one two, five five five, oh one four two]]
+my number's [[PHONE:+1 404 555 0177]] that's my cell
+if I don't pick up try my work number [[PHONE:seven one eight five five five two two two two]]
+you can email me at [[EMAIL:priya dot castillo at outlook dot com]]
+email is [[EMAIL:j_moreno88@example.org]]
+it's [[EMAIL:marcus underscore lee at gmail dot com]] lowercase
+account number [[ACCOUNT_NUMBER:one oh oh oh, two three four five]]
+my acct is [[ACCOUNT_NUMBER:10007788]] and pin [[PIN:9 9 0 1]]
+customer id [[ACCOUNT_NUMBER:44 55 66 77]]
+the pin is [[PIN:double seven double three]]
+pin [[PIN:oh one oh one]]
+the text code was [[OTP:four eight two nine one six]]
+they sent me a verification code [[OTP:551 902]]
+routing [[BANK_ROUTING:021000021]] account [[BANK_ACCOUNT:7788990011]] it's checking
+my name's [[PERSON:siobhan o'malley]]
+hi this is [[PERSON:dr. raymond chu]] calling about my bill
+it's under my mom's name, [[PERSON:linda fischer]]
+I'm calling on behalf of [[PERSON:george abara]], he's my father
+I live at [[ADDRESS:221 baker street]]
+my address is [[ADDRESS:nine oh one elm avenue apartment 4]]
+the service address is [[ADDRESS:15 Cedar Ct.]]
+I was born [[DATE_OF_BIRTH:july 4th, 1976]]
+date of birth [[DATE_OF_BIRTH:the twelfth of may nineteen ninety]]
+dob [[DATE_OF_BIRTH:03/22/1988]]
+my birthday is [[DATE_OF_BIRTH:october thirty first]]
+the bill says {{PHONE:1-800-555-0100}} for support
+I called {{PHONE:eight eight eight five five five oh one nine nine}} twice already
+my ticket is {{REFERENCE:CS-48213377}} from last week
+case number {{REFERENCE:77120045}}
+I paid {{MONEY:$129.99}} on the 5th
+it's {{MONEY:eighty nine ninety nine}} a month now
+I have the {{MODEL:NW-900}} and two satellites
+we got fiber in {{YEAR:2021}}
+I pressed {{MENU:one}} then {{MENU:four}}
+it was down from {{TIME:2 to 5}} yesterday
+the speed test said {{SPEED:940}} down
+my zip is {{ZIP:30318}}
+card ending in {{CARD_LAST4:4242}}
+the technician is coming {{DATE:march 3rd}} between {{TIME:8 and 12}}
+I'm on the {{PLAN:Fiber 500}} plan
+the router's ip is {{IP:192.168.1.1}}
+they said it'd take {{DURATION:7 to 10}} business days
+can you hear me ok, I'm on speaker
+oh no it dropped again, one sec
+my kid is twelve and she games all night

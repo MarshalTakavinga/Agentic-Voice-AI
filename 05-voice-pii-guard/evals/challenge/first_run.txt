@@ -1,0 +1,9 @@
+60 utterances
+{'sensitive_spans': 44, 'recall': 0.9091, 'precision': 0.9545, 'false_positives': 2, 'hard_negatives': 19, 'hard_negatives_redacted': 1, 'leaked_char_rate': 0.04795}
+{"ACCOUNT_NUMBER": [3, 1.0, 1.0, 1.0], "ADDRESS": [3, 1.0, 1.0, 1.0], "BANK_ACCOUNT": [1, 1.0, null, 0.0], "BANK_ROUTING": [1, 1.0, 1.0, 1.0], "CARD_EXPIRY": [3, 1.0, 1.0, 1.0], "CREDIT_CARD": [6, 1.0, 1.0, 0.8333], "CVV": [3, 0.6667, 1.0, 1.0], "DATE_OF_BIRTH": [4, 1.0, 1.0, 1.0], "EMAIL": [3, 1.0, 1.0, 1.0], "IP_ADDRESS": [0, null, 0.0, null], "NUMBER": [0, null, 1.0, null], "OTP": [2, 1.0, 1.0, 1.0], "PERSON": [4, 0.5, 1.0, 1.0], "PHONE": [4, 0.75, 1.0, 1.0], "PIN": [3, 1.0, 1.0, 1.0], "US_SSN": [4, 1.0, 1.0, 1.0]}
+  MISS CVV 0.0 | seven one seven | expiration twelve twenty eight and the three digits on the back are seven one seven
+  MISS PHONE 0.62 | (312) 555-0142 | my phone is (312) 555-0142
+  MISS PERSON 0.23 | dr. raymond chu | hi this is dr. raymond chu calling about my bill
+  MISS PERSON 0.0 | linda fischer | it's under my mom's name, linda fischer
+  FP negative IP |  | the router's ip is 192.168.1.1
+  FP unlabeled IP_ADDRESS | 192.168.1.1 | the router's ip is 192.168.1.1

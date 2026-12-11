@@ -1,0 +1,52 @@
+# Challenge set 2. Written after the detection rules were final; never used to change them.
+# Markup: [[TYPE:text]] sensitive span; {{TYPE:text}} hard negative that must stay.
+alright here's the card, [[CREDIT_CARD:four four eight five, oh two seven three, one five three six, nine two one four]]
+umm it's [[CREDIT_CARD:5425 2334 3010 9903]], is that the one on file
+I'll read it slowly, [[CREDIT_CARD:three four, one one, one one one one, one one one one one]]
+the card is [[CREDIT_CARD:4 0 0 0 0 5 6 6 5 5 6 6 5 5 5 6]]
+put it on the discover [[CREDIT_CARD:six oh one one, oh oh oh nine, nine oh one three, nine four two four]]
+it says valid through [[CARD_EXPIRY:oh nine slash thirty]]
+expiry [[CARD_EXPIRY:04/29]] and the cvc is [[CVV:three one eight]]
+three numbers on the back, [[CVV:five oh two]]
+my social security number is [[US_SSN:four three two, one oh, nine eight seven six]]
+here's my social, [[US_SSN:212-67-3311]]
+need the last 4 of the social? it's [[US_SSN:5 5 1 0]]
+best callback is [[PHONE:nine one seven, two two two, three four five six]]
+you can text [[PHONE:646.555.0198]]
+my husband's cell is [[PHONE:two one two five five five one two one two]]
+or try the house phone [[PHONE:(718) 555 0110]]
+email's [[EMAIL:tomas dot lindqvist at proton dot me]]
+send it to [[EMAIL:aisha.okonkwo+billing@yahoo.com]]
+the acct number is [[ACCOUNT_NUMBER:one oh oh oh, five five oh two]]
+my customer number is [[ACCOUNT_NUMBER:10 00 91 17]]
+uh my account? [[ACCOUNT_NUMBER:one zero zero zero eight eight one two]]
+pin is [[PIN:two two seven nine]]
+the passcode, [[PIN:oh eight one five]]
+the code you just texted me is [[OTP:seven seven three oh one two]]
+take it out of my checking, routing [[BANK_ROUTING:011000015]] account [[BANK_ACCOUNT:4400 1234 5678]]
+this is [[PERSON:marisol vega]], I called yesterday
+my name is [[PERSON:Kwame Mensah]].
+the account's under [[PERSON:jennifer o'brien]]
+I'm calling for my dad [[PERSON:harold kim]], he's hard of hearing
+we live at [[ADDRESS:4410 Lakeshore Drive]]
+service address is [[ADDRESS:twelve fifteen birch lane apartment 7c]]
+my birthday is [[DATE_OF_BIRTH:feb 2nd 1991]]
+date of birth [[DATE_OF_BIRTH:11-05-1983]]
+I was born on [[DATE_OF_BIRTH:the third of august, nineteen seventy two]]
+I got charged {{MONEY:$45.00}} twice
+the plan is {{MONEY:sixty dollars}} right
+my confirmation number is {{REFERENCE:58302217}}
+the tech's work order says {{REFERENCE:WO-5001}}
+I'm on the {{PLAN:fiber 2 gig}} plan
+I've had the {{MODEL:NW-700}} since {{YEAR:2022}}
+the outage map says {{TIME:6 pm}}
+it took {{DURATION:forty five minutes}} on hold
+the light blinked {{COUNT:three}} times
+I called the {{PHONE:1-888-555-0123}} number on the website
+card ending {{CARD_LAST4:9903}} is fine
+my zip code is {{ZIP:94110}}
+the modem is at {{IP:10.0.0.1}}
+can you just double check the address on file
+one second, the dog is barking
+no, it's the other one
+it went down around noon and came back at like two
