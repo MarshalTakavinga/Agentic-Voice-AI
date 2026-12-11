@@ -95,6 +95,19 @@ From challenge set 2's misses, plus scope:
 | Non-English speech | – | Spanish digit words first |
 | Audio needs a transcript with word times | – | Bring your ASR's JSON; the demo uses faster-whisper |
 
+## Using it with Genesys Cloud
+
+Genesys Cloud has strong native controls, and they come first: **Secure Flow** collects payments with no recording or agent access, **Secure Pause** lets agents stop the recording, and **automatic redaction** in Speech and Text Analytics masks card and personal data inside the platform. Secure Pause and Secure Flow are validated as Level 1 PCI DSS-compliant. For card payments, use Secure Flow.
+
+Voice PII Guard covers what those features don't:
+
+* **the near real-time transcript stream** that feeds agent assist and LLMs, which native masking doesn't reach;
+* **data that leaves the platform**: exported transcripts and recordings in a data lake, QA tool or AI pipeline;
+* **missed Secure Pauses**: flagging interactions where a card was read aloud, for a review or purge workflow;
+* **per-entity control and measured accuracy**, where the native feature offers two on/off toggles.
+
+It would connect through Genesys's documented integration points: AudioHook Monitor (live audio to your ASR), the Transcription Connector, transcription notifications, and the recording export APIs. The adapters aren't built yet (milestone 3). Details, links to Genesys's documentation and a diagram: [`docs/genesys.md`](docs/genesys.md).
+
 ## Quick start
 
 ```bash
@@ -160,7 +173,7 @@ More in [`docs/decisions.md`](docs/decisions.md). Security notes: [`SECURITY.md`
 |---|---|---|
 | **1. Speech-aware redaction everywhere** | Number reassembly, validators, context, policies, transcripts, audio, middleware, API, corpus and challenge evals, Presidio comparison | ✅ this release |
 | 2. Close the gaps and add a reviewer | Challenge-set-2 gaps, optional LLM second pass for health and free-text details (may flag, never un-redact), Spanish digits, streaming mode for live transcripts | Planned |
-| 3. Adoption across the portfolio | Replace the redactors in [01](../01-agentic-voice-ivr), [02](../02-sip-call-doctor) and [04](../04-contact-center-copilot) with this package; Amazon Transcribe PII redaction and Comprehend compared in the report | Planned |
+| 3. Adoption and platform adapters | Replace the redactors in [01](../01-agentic-voice-ivr), [02](../02-sip-call-doctor) and [04](../04-contact-center-copilot) with this package; Genesys Cloud adapters (AudioHook Monitor, transcription notifications, recording export) and Amazon Connect / Transcribe; Transcribe PII redaction and Comprehend compared in the report | Planned |
 
 ## Layout
 
@@ -170,7 +183,7 @@ piiguard/              numbers.py (reassembly) · detect.py · guard.py · polic
 data/samples/          synthesized dual-channel call (WAV + Transcribe JSON)
 evals/corpus/          generated dev/test splits (scripts/generate_corpus.py)
 evals/challenge/       hand-written challenge sets and the first-run record
-docs/                  decisions, OpenAPI
+docs/                  decisions, Genesys Cloud integration guide, OpenAPI
 ```
 
 ## License
